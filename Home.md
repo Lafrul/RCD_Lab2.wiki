@@ -8,15 +8,32 @@ Por esta razón a continuación se explicara como hacer una Red SOHO, desde que 
 
 ## 2. Montaje
 ### 2.1 Elementos de red
+(Foto de la tipología que nos dio el profesor. Cuales solo dispositivos de capa 2, capa 3, etc. Cuales dispositivos son nodos intermedios y cuales terminales. Dentro de que red estan los dispositivos (unos routers pertenecen a 2: por ejemplo ISP_BOG esta en la red de internet y en la wan).) 
+
 ### 2.2 Sala de redes
+(Que hay en cada rack. Como estan conectados entre si los patchPannels de interconexion. Imagen de racks y de la sala)
+
 ### 2.3 Tipología
+(Que redes hay(WANs, LANs, SOHO, Interntet, Servidores))
+
 #### 2.3.1 Subneteo
+(Procedimiento detallado de como se hizo el subneteo. Imagen de la tabla de subneteo)
+
 #### 2.3.2 Direccionamiento
+(Tabla de direccionamiento y su explicacion)
+
 ## 3. Configuración y verificación
-(Con las preguntas que hay en procedimiento)
+(TODAS las configuraciones. Con las preguntas que hay en procedimiento. (FALTAN SUBTITULOS TODAVIA))
+
 ## 4. Resultados y análisis
+(TODO lo que pide en el pdf con las instrucciones del laboratorio)
+
 ## 5. Retos presentados y recomendaciones
+(Con respecto a aspectos tecnicos y de trabajo en equipo)
+
 ## 6. Conclusiones
+(Conclusiones del laboratorio)
+
 ## Referencias
 
 
