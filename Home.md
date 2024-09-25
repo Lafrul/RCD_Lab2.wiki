@@ -1,13 +1,30 @@
 # Laboratorio #2 Redes y Comunicación de datos
 ## 1. Introducción
-Hoy en día el internet es ampliamente usado alrededor de todo el mundo ya sea de carácter domestico en las casas o de forma empresarial, y a pesar de que la función que cumplen es la misma, la manera en la que se dan las conexiones en una red domestica y en una red empresarial es algo diferente ya que podríamos decir que en el caso de las redes empresariales o dicho de otra manera en las redes SOHO (Small Office Home Office) son algo mas sofisticado ya que estas generalmente a este tipo de redes se conectan una gran cantidad de dispositivos, desde computadores y smartphones hasta impresoras y servidores.
+El internet se ha vuelto una herramienta fundamental para casi todas las empresas ya que a través de este se realizan muchas de las operaciones más importantes de la empresa, funciones tales como la información de los empleados, información de la empresa y entre otras importantes funciones y a pesar de que esta información se puede guardar en un servidor, las empresas pequeñas no cuentan con ese tipo de presupuesto, así que por esa razón y otras mas existen las redes SOHO (Small Office Home Office).
 
-En las redes SOHO generalmente se usa algo que se llama Subneteo que sirve para por dividir la red en diferentes pedazos. Esto nos ayudara a segmentar quienes personas tienen permisos o accesos a ciertas funciones de la red y para tener una mejor gestión de la red y una mayor seguridad en las redes.
+Una red SOHO se refiere a una conexión de red LAN ethernet por un cable o una combinación de conexiones por cable o inalámbricas estas redes suelen implicar a un número reducido de empleados, normalmente entre 1 y 10. Permite un flujo fluido de información y datos, lo que permite a los empleados colaborar eficazmente y acceder a recursos compartidos.
 
-Por esta razón a continuación se explicara como hacer una Red SOHO, desde que es el cableado estructurado para que nos sirve y como se implemento en este proyecto hasta la configuración de los dispositivos de red y por que se escogió esta configuración, para que aquellos que deseen seguir el procedimiento que se realizo puedan entender como funcionan las redes SOHO
+Comprendido lo anterior en este proyecto se encontrará el cómo se hizo y configuro una red SOHO en la herramienta CISCO PACKET TRACER y como se implemento el cableado estructurado, Subneteo y la configuración de los dispositivos de internet.
 
 ## 2. Montaje
 ### 2.1 Elementos de red
+
+![image](https://github.com/user-attachments/assets/d15c4a64-c459-4dcc-a26b-037d1ecd709f)
+
+En este proyecto se utilizaron los siguientes dispositivos
+• Dispositivos de red:
+ - 4 switch - Dispositivo de capa 2
+ - 1 Wireless LAN Controler (WLC) – Dispositivo de capa 3
+ - 1 Access Point (Dispositivo de Capa 2)
+ - 5 Router, 2 Usados como Router y 3 Usados como Internet Service Provider (ISP) para simular la red de internet – Dispositivos de Capa 3
+• Nodos:
+ - 4 Computadores
+ - 1 Tablet
+ - 1 Laptop
+ - 1 Smartphone
+ - 1 Impresora
+ - 3 servidores
+
 (Foto de la tipología que nos dio el profesor. Cuales solo dispositivos de capa 2, capa 3, etc. Cuales dispositivos son nodos intermedios y cuales terminales. Dentro de que red estan los dispositivos (unos routers pertenecen a 2: por ejemplo ISP_BOG esta en la red de internet y en la wan).) 
 
 ### 2.2 Sala de redes
