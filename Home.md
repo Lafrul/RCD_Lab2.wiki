@@ -5,3 +5,18 @@ Hoy en día el internet es ampliamente usado alrededor de todo el mundo ya sea d
 En las redes SOHO generalmente se usa algo que se llama Subneteo que sirve para por dividir la red en diferentes pedazos. Esto nos ayudara a segmentar quienes personas tienen permisos o accesos a ciertas funciones de la red y para tener una mejor gestión de la red y una mayor seguridad en las redes.
 
 Por esta razón a continuación se explicara como hacer una Red SOHO, desde que es el cableado estructurado para que nos sirve y como se implemento en este proyecto hasta la configuración de los dispositivos de red y por que se escogió esta configuración, para que aquellos que deseen seguir el procedimiento que se realizo puedan entender como funcionan las redes SOHO
+
+## 2. Montaje
+### 2.1 Elementos de red
+### 2.2 Sala de redes
+### 2.3 Tipología
+#### 2.3.1 Subneteo
+#### 2.3.2 Direccionamiento
+## 3. Configuración y verificación
+(Con las preguntas que hay en procedimiento)
+## 4. Resultados y análisis
+## 5. Retos presentados y recomendaciones
+## 6. Conclusiones
+## Referencias
+
+
