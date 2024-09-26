@@ -35,8 +35,10 @@ En este proyecto se utilizaron los siguientes dispositivos
 En este proyecto se usan tres tipologías de red la primera son redes LAN donde una de ellas es la red SOHO, y la otra es donde están los servidores. Las redes VLAN, las redes VLAN (Virtual Local Area Network) que están dentro de la red SOHO y son 4 de ellas y se les dio nombre de “Guest” con una ID 20 y están conectados los dispositivos PC1-4 y smarthpone, la siguiente VLAN tiene como nombre “Internal” con id 40 y tiene conectados los dispositivos PC2-4 y tablet, la otra red VLAN tiene como nombre “TI Staff” con ID 55 y tiene conectads los dispositivos server, printer y laptop 
 
 ![image](https://github.com/user-attachments/assets/d93fd559-7964-4a89-8f94-424b421ea8a8)
+
 Figura 1. VLANs
 
+Y por ultimo la tipologia WAN, que es toda la red incluyendo los ISP que simularon lo que es la red de internet
 (Que redes hay(WANs, LANs, SOHO, Interntet, Servidores))
 
 #### 2.3.1 Subneteo
