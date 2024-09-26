@@ -51,22 +51,6 @@ Figura 2. Sevrers
 
 Figura 3. Internet
 
-
-En este proyecto se utilizaron los siguientes dispositivos
-• Dispositivos de red:
- - 4 switch - Dispositivo de capa 2
- - 1 Wireless LAN Controler (WLC) – Dispositivo de capa 3
- - 1 Access Point (Dispositivo de Capa 2)
- - 5 Router, 2 Usados como Router y 3 Usados como Internet Service Provider (ISP) para simular la red de internet – Dispositivos de Capa 3
-• Nodos:
- - 4 Computadores
- - 1 Tablet
- - 1 Laptop
- - 1 Smartphone
- - 1 Impresora
- - 3 servidores
-
-
 (Foto de la tipología que nos dio el profesor. Cuales solo dispositivos de capa 2, capa 3, etc. Cuales dispositivos son nodos intermedios y cuales terminales. Dentro de que red estan los dispositivos (unos routers pertenecen a 2: por ejemplo ISP_BOG esta en la red de internet y en la wan).) 
 
 ### 2.2 Sala de redes
@@ -78,7 +62,7 @@ En este proyecto se usan tres tipologías de red la primera son redes LAN donde 
 
 ![image](https://github.com/user-attachments/assets/d93fd559-7964-4a89-8f94-424b421ea8a8)
 
-Figura 2. VLANs
+Figura 4. VLANs
 
 Y por ultimo la tipologia WAN, que es toda la red incluyendo los ISP que simularon lo que es la red de internet
 (Que redes hay(WANs, LANs, SOHO, Interntet, Servidores))
