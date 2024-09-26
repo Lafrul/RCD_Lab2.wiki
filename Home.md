@@ -14,12 +14,12 @@ Comprendido lo anterior en este proyecto se encontrará el cómo se hizo y confi
 En este proyecto se utilizaron los siguientes dispossitivos
 
 • Red SOHO
- - Dispositivos de red:
+ - Nodos intermedios:
   - 3 Switch – Capa 2
   - Access Point – Capa 2
   - 1 WLC (Wireless LAN Controler) – Capa 3
   - Router – Capa 3
-  - Nodos:
+ - Nodos terminales:
   - 4 Desktop
   - 1 Laptop
   - 1 Tablet
@@ -32,19 +32,19 @@ En este proyecto se utilizaron los siguientes dispossitivos
 Figura 1. Red SOHO 
 
 • Servers
- - Dispositivos de Red:
+ - Nodos intermedios:
   - 1 Switch – Capa 2
   - 1 Router - Capa 3
- - Nodos: 
+ - Nodos terminales: 
   - Servidor Web
   - Servidor DNS
 
 ![image](https://github.com/user-attachments/assets/980064ea-d8b0-4c4c-824d-f08a4c1e1a4c)
 
-Figura 2. Sevrers
+Figura 2. Servers
 
 • Internet
- -Dispositivos de Red:
+ - Nodos intermedios:
   - 3 Router ISP – Capa 3 
 
 ![image](https://github.com/user-attachments/assets/cd1aa1f3-6b38-46c6-9191-25e7d584434c)
