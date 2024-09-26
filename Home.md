@@ -11,6 +11,47 @@ Comprendido lo anterior en este proyecto se encontrará el cómo se hizo y confi
 
 ![image](https://github.com/user-attachments/assets/d15c4a64-c459-4dcc-a26b-037d1ecd709f)
 
+En este proyecto se utilizaron los siguientes dispossitivos
+
+• Red SOHO
+ - Dispositivos de red:
+  - 3 Switch – Capa 2
+  - Access Point – Capa 2
+  - 1 WLC (Wireless LAN Controler) – Capa 3
+  - Router – Capa 3
+  - Nodos:
+  - 4 Desktop
+  - 1 Laptop
+  - 1 Tablet
+  - 1 Smartphone
+  - 2 Impresoras
+  - 1 Servidor DHCP
+
+![image](https://github.com/user-attachments/assets/3d392ce9-bb38-4f47-b7e0-1d61030da555)
+
+Figura 1. Red SOHO 
+
+• Servers
+ - Dispositivos de Red:
+  - 1 Switch – Capa 2
+  - 1 Router - Capa 3
+ - Nodos: 
+  - Servidor Web
+  - Servidor DNS
+
+![image](https://github.com/user-attachments/assets/980064ea-d8b0-4c4c-824d-f08a4c1e1a4c)
+
+Figura 2. Sevrers
+
+• Internet
+ -Dispositivos de Red:
+  - 3 Router ISP – Capa 3 
+
+![image](https://github.com/user-attachments/assets/cd1aa1f3-6b38-46c6-9191-25e7d584434c)
+
+Figura 3. Internet
+
+
 En este proyecto se utilizaron los siguientes dispositivos
 • Dispositivos de red:
  - 4 switch - Dispositivo de capa 2
@@ -25,6 +66,7 @@ En este proyecto se utilizaron los siguientes dispositivos
  - 1 Impresora
  - 3 servidores
 
+
 (Foto de la tipología que nos dio el profesor. Cuales solo dispositivos de capa 2, capa 3, etc. Cuales dispositivos son nodos intermedios y cuales terminales. Dentro de que red estan los dispositivos (unos routers pertenecen a 2: por ejemplo ISP_BOG esta en la red de internet y en la wan).) 
 
 ### 2.2 Sala de redes
@@ -36,7 +78,7 @@ En este proyecto se usan tres tipologías de red la primera son redes LAN donde 
 
 ![image](https://github.com/user-attachments/assets/d93fd559-7964-4a89-8f94-424b421ea8a8)
 
-Figura 1. VLANs
+Figura 2. VLANs
 
 Y por ultimo la tipologia WAN, que es toda la red incluyendo los ISP que simularon lo que es la red de internet
 (Que redes hay(WANs, LANs, SOHO, Interntet, Servidores))
