@@ -11,7 +11,9 @@ Comprendido lo anterior en este proyecto se encontrará el cómo se hizo y confi
 
 ![image](https://github.com/user-attachments/assets/d15c4a64-c459-4dcc-a26b-037d1ecd709f)
 
-En este proyecto se utilizaron los siguientes dispossitivos
+_Figura 1. Topología de red_
+
+En este proyecto se utilizaron los siguientes dispositivos:
 
 • Red SOHO
  - Nodos intermedios:
@@ -29,7 +31,7 @@ En este proyecto se utilizaron los siguientes dispossitivos
 
 ![image](https://github.com/user-attachments/assets/3d392ce9-bb38-4f47-b7e0-1d61030da555)
 
-Figura 1. Red SOHO 
+_Figura 2. Red SOHO_
 
 • Servers
  - Nodos intermedios:
@@ -41,7 +43,7 @@ Figura 1. Red SOHO
 
 ![image](https://github.com/user-attachments/assets/980064ea-d8b0-4c4c-824d-f08a4c1e1a4c)
 
-Figura 2. Servers
+Figura 3. Servers
 
 • Internet
  - Nodos intermedios:
@@ -49,7 +51,7 @@ Figura 2. Servers
 
 ![image](https://github.com/user-attachments/assets/cd1aa1f3-6b38-46c6-9191-25e7d584434c)
 
-Figura 3. Internet
+Figura 4. Internet
 
 (Foto de la tipología que nos dio el profesor. Cuales solo dispositivos de capa 2, capa 3, etc. Cuales dispositivos son nodos intermedios y cuales terminales. Dentro de que red estan los dispositivos (unos routers pertenecen a 2: por ejemplo ISP_BOG esta en la red de internet y en la wan).) 
 
