@@ -43,7 +43,7 @@ _Figura 2. Red SOHO_
 
 ![image](https://github.com/user-attachments/assets/980064ea-d8b0-4c4c-824d-f08a4c1e1a4c)
 
-Figura 3. Servers
+_Figura 3. Servers_
 
 • Internet
  - Nodos intermedios:
@@ -51,7 +51,7 @@ Figura 3. Servers
 
 ![image](https://github.com/user-attachments/assets/cd1aa1f3-6b38-46c6-9191-25e7d584434c)
 
-Figura 4. Internet
+_Figura 4. Internet_
 
 (Foto de la tipología que nos dio el profesor. Cuales solo dispositivos de capa 2, capa 3, etc. Cuales dispositivos son nodos intermedios y cuales terminales. Dentro de que red estan los dispositivos (unos routers pertenecen a 2: por ejemplo ISP_BOG esta en la red de internet y en la wan).) 
 
@@ -64,7 +64,7 @@ En este proyecto se usaron tres tipos de red. El primero, son redes LAN donde un
 
 ![image](https://github.com/user-attachments/assets/d93fd559-7964-4a89-8f94-424b421ea8a8)
 
-Figura 4. VLANs
+_Figura 5. VLANs_
 
 Y por ultimo la tipologia WAN, que es toda la red incluyendo los ISP que simularon lo que es la red de internet
 (Que redes hay(WANs, LANs, SOHO, Interntet, Servidores))
