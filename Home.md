@@ -70,6 +70,36 @@ Y por ultimo la tipologia WAN, que es toda la red incluyendo los ISP que simular
 (Que redes hay(WANs, LANs, SOHO, Interntet, Servidores))
 
 #### 2.3.1 Subneteo
+
+Ahora necesitábamos diferentes redes para que ciertos grupos pudieran a acceder a ciertos permisos dentro de la red, pero en un caso real seria demasiado caro hacer tantas redes, asi que aquí entro el uso de las VLAN. Una VLAN es una colección de computadoras en una o varias LAN que se agrupan en un solo dominio de difusión, independientemente de su ubicación física, oh descrito de otra forma es una red LAN (o WLAN) dentro de una red LAN (o WLAN) osea una red virtual, asi que de una red LAN se pueden formar varias redes VLAN.
+Se configuraron las siguientes 5 VLAN en nuestra red SOHO:
+
+ • Guest (Invitados) VLAN ID 20
+ • Internal (Interno) VLAN ID 40
+ • TI Staff VLAN ID 55
+ • Native (Nativa) VLAN ID 99
+
+Como se puede intuir a partir de los nombres de cada VLAN, la VLAN Guest, esta destinada para que puedan acceder todas las personas externas a la empresa y tendrán un acceso limitado a la red. La VLAN internal esta destinado para los empleados de la empresa y por ultimo la VLAN TI Staff esta destinada para los trabajadores que se encargan del mantenimiento y manejo de la red.
+En cuanto a la VLAN Native mantiene la compatibilidad con el tráfico sin etiquetar de modelos anteriores común a las situaciones de LAN antiguas. 
+Ahora cada una de estas redes tenía un requerimiento de cantidad de clientes por cada red:
+
+ • Guest – 1022 IP disponibles
+ • Internal – 1022 IP disponibles
+ • TI Staff – 254 IP disponibles
+ • Native (Nativa) – 254 IP disponibles
+
+Hay que tener en cuenta que la red es una IPv4 Clase B la cual puede asignar hasta 65534 IPv4, asi que se podían usar los espacios desde 172.19.0.0 hasta 172.19.255.255.
+Una vez se tuvieron claros los requerimientos se hizo el siguiente calculo para poder asignar los intervalos de IP a cada VLAN:
+
+![image](https://github.com/user-attachments/assets/3770dff3-4010-438b-b362-06a5f07ccb26)
+
+_Figura.6 VLAN 20 y 40_
+
+Como se puede observar en la _Figura. 6 VLAN 20 y 40_, lo primero que se hizo fue pasar la cantidad de IP requeridas a binario para saber cuántos bits ocupa en este caso ocupa 10 bits, luego con la mascara de subred la pasamos a binario, y como sabemos requerimos 10 bits de espacio en la sub red, y ya que tenemos 16 bits de espacio libre (los bits que están en 0) entonces nos sobran 6 bits, esos bits los cambiamos a unos, estos unos deben ir seguidos, ahora nuestra nueva mascara de subred es 255.255.252.0 y tendrá un incremento de 4 para cada cambio de subred como se puede ver en la _Figura. 6 VLAN 20 y 40_.
+Muy bien ahora, para ver cuantas subredes se podían tener lo que se hizo fue calcular 2^6 donde 6 es el número de bits que cambiamos de 0 a 1 y el resultado de esto fue 64, asi que se pueden hacer un total de 64 subredes con 1022 IPv4 disponibles, por cierto, para calcular el espacio o número de IPv4 disponibles en la red es con tomando la cantidad de 0 que tiene la máscara de subred que en este caso son 10, asi que se hace el siguiente calculo (2^10)-2 = 1022 IPv4 disponibles
+
+
+
 (Procedimiento detallado de como se hizo el subneteo. Imagen de la tabla de subneteo)
 
 #### 2.3.2 Direccionamiento
