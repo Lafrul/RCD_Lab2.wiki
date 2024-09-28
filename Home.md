@@ -74,7 +74,7 @@ Y por ultimo la tipologia WAN, que es toda la red incluyendo los ISP que simular
 Ahora necesitábamos diferentes redes para que ciertos grupos pudieran a acceder a ciertos permisos dentro de la red, pero en un caso real seria demasiado caro hacer tantas redes, asi que aquí entro el uso de las VLAN. Una VLAN es una colección de computadoras en una o varias LAN que se agrupan en un solo dominio de difusión, independientemente de su ubicación física, oh descrito de otra forma es una red LAN (o WLAN) dentro de una red LAN (o WLAN) osea una red virtual, asi que de una red LAN se pueden formar varias redes VLAN.
 Se configuraron las siguientes 5 VLAN en nuestra red SOHO:
 
- • Guest (Invitados) VLAN ID 20
+   • Guest (Invitados) VLAN ID 20
  • Internal (Interno) VLAN ID 40
  • TI Staff VLAN ID 55
  • Native (Nativa) VLAN ID 99
