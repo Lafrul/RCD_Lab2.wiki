@@ -194,6 +194,45 @@ Luego de ese proceso nuevamente se paso a escoger los rangos de IPv4 de la VLAN 
 
 172.19.99.0 – 172.19.99.255 VLAN 99
 
+Ahora una vez terminado la designación de IP de las redes VLAN de la red SOHO aun quedo por hacerse el Subneteo de la red de internet y la red de los servidores, y esto se hace ya que tanto la red de internet como la de los servidores están usando IPv4 publica, asi que para no desperdiciar espacio de red se hace el subneteo y este proceso es exactamente el mismo que en los ejercicios anteriores pero nuevamente el requerimiento cambio y ahora tanto la IPv4 y la máscara de subred también cambio ya que es una red diferente
+
+IPv4 = 11.31.8.0/24
+
+Vieja Mascara de subred = 255.255.255.0
+
+Aquí se requerían solamente 2 IPv4 ya que era una conexión de punto a punto entre router.
+
+2 = 10 -> 2 Bits 
+
+Aquí solamente se requerían dos bits de espacio
+
+255.255.255.0 = 11111111.11111111.11111111.00000000
+
+Nueva mascara de subred = 255.255.255.252 = 11111111.11111111.11111111.11111100
+
+Subredes = 2^6 = 64
+
+Tamaño de la subred = (2^2)-2 = 2 IPv4
+
+Incremento de 4 para cambiar entre una subred y otra
+
+Ya realizado este procedimiento ahora se procedió a escoger los rangos de IPv4.
+
+11.31.8.0 - 11.31.8.3 -> ISP_BOG con ISP_NET
+
+11.31.8.4 - 11.31.8.7 -> ISP_NET con ISP_BOG
+
+11.31.8.8 - 11.31.8.11
+
+11.31.8.12 - 11.31.8.15
+
+.
+
+.
+
+.
+
+11.31.8.252 - 11.31.8.255
 
 
 (Procedimiento detallado de como se hizo el subneteo. Imagen de la tabla de subneteo)
