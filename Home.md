@@ -197,7 +197,7 @@ Luego de ese proceso nuevamente se paso a escoger los rangos de IPv4 de la VLAN 
 
 Ahora, una vez terminado la designación de IP de las redes VLAN de la red SOHO se hizo el subneteo de la red de internet y la red de los servidores. Esto se hizo porque en un mismo router no puede tener más de una interfaz dentro de la misma subred, debido a que esto sería ineficiente y evitaría que cada interfaz tuviera su propio dominio broadcast, además de que el subneteo permitió disminuir el desperdicio de espacio de red, ya que tanto la red de internet como la de los servidores usan direcciones IPv4 públicas. El proceso que se llevó a cabo fue exactamente el mismo que en los ejercicios anteriores pero nuevamente el requerimiento y la red inicial cambiaron, por lo que la IPv4 y la máscara de subred también cambiaron.
 
-**Internet:**
+**Internet 1 y 2:**
 
 IPv4 = 11.31.8.0/24
 
