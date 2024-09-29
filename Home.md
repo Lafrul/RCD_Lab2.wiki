@@ -383,9 +383,49 @@ Esto es una idea muy general de los comandos necesarios para hacer la configurac
 
 #### 3.1.2 Controlador de LAN inalámbrica y access point
 
+Para configurar el WLC o controlador de LAN inalámbrica, se le asignó su dirección IPv4, máscara de subred, puerta de enlace predeterminada y dirección IP del servidor DNS en la sección de _management_ en la ventana de _config_ del dispositivo.
 
+<img width="692" alt="Screenshot 2024-09-29 at 4 23 47 PM" src="https://github.com/user-attachments/assets/6961be08-e523-4540-9839-930070e7aedd">
+
+_Figura 11. Configuración básica WLC_
+
+El LAP o lightweight access point se configuró de manera muy similar, ingresando la puerta de enlace predeterminada en la sección de _Global settings_ de la ventana de _config_, y la dirección IPv4 y máscara de subred en la sección de _Interface GigabitEthernet0_ en la ventana de _config_.
+
+<img width="692" alt="Screenshot 2024-09-29 at 4 28 31 PM" src="https://github.com/user-attachments/assets/439ab2dd-5bb9-4335-b3d8-82851f42e4e0">
+
+_Figura 12. Asignación de puerta de enlace predeterminada LAP_
+
+<img width="687" alt="Screenshot 2024-09-29 at 4 29 25 PM" src="https://github.com/user-attachments/assets/4661438d-52fb-40a8-a25d-97fdd0fb0522">
+
+_Figura 13. Asignación de IP y máscara de subred LAP_
 
 #### 3.1.3 Servidores
+
+La configuración básica de los servidores de DHCP, DNS y web, se realizó de manera muy similar a la del LAP. Se asignó la puerta de enlace predeterminada en la sección de _Global settings_ de la ventana de _config_, y la dirección IPv4 y máscara de subred en la sección de _Interface FastEthernet0_ en la ventana de _config_.
+
+<img width="691" alt="Screenshot 2024-09-29 at 4 32 37 PM" src="https://github.com/user-attachments/assets/c5310079-40fc-41b4-9d8a-6f9559c591e4">
+
+_Figura 14. Asignación de puerta de enlace predeterminada servidor DHCP_
+
+<img width="693" alt="Screenshot 2024-09-29 at 4 32 50 PM" src="https://github.com/user-attachments/assets/605b5df0-adbb-4c86-9098-7640b4fd6316">
+
+_Figura 15. Asignación de IP y máscara de subred servidor DHCP_
+
+<img width="694" alt="Screenshot 2024-09-29 at 4 34 31 PM" src="https://github.com/user-attachments/assets/94a5a4e9-ede8-48de-bfb1-bc054b73e07a">
+
+_Figura 16. Asignación de puerta de enlace predeterminada servidor DNS_
+
+<img width="697" alt="Screenshot 2024-09-29 at 4 34 42 PM" src="https://github.com/user-attachments/assets/ca9b9b93-6284-43ed-a8ca-d7cf35c37f1b">
+
+_Figura 17. Asignación de puerta de enlace predeterminada servidor DNS_
+
+<img width="693" alt="Screenshot 2024-09-29 at 4 37 01 PM" src="https://github.com/user-attachments/assets/0431b637-6485-4ebc-b36e-1b892bf557fe">
+
+_Figura 18. Asignación de puerta de enlace predeterminada servidor web_
+
+<img width="684" alt="Screenshot 2024-09-29 at 4 37 29 PM" src="https://github.com/user-attachments/assets/eaeaad34-a4f6-434d-ba06-fc1e94764d42">
+
+_Figura 19. Asignación de puerta de enlace predeterminada servidor web_
 
 #### 3.1.4 Hosts
 
