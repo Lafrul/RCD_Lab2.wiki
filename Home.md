@@ -84,7 +84,7 @@ Ahora cada una de estas redes tenía un requerimiento de cantidad de clientes po
 
 <img width="673" alt="Screenshot 2024-09-29 at 12 58 07 PM" src="https://github.com/user-attachments/assets/2a8f8363-1a8a-4166-9083-736b78189e0d">
 
-_Figura.6 Tabla de subneteo_
+_Figura 6. Tabla de subneteo_
 
 Hay que tener en cuenta que la red es una IPv4 Clase B la cual puede asignar hasta 65534 IPv4, asi que se podían usar los espacios desde 172.19.0.0 hasta 172.19.255.255.
 
@@ -303,7 +303,12 @@ Ya realizado este procedimiento ahora se procedió a escoger los rangos de IPv4.
 Una vez que se realizó el subneteo a todas las redes lo siguiente es configurar los switches para para poder hacer las VLAN y configurar el subneteo, ese procedimiento se encuentra a continuación en la sección _#3. Configuración y verificación._
 
 #### 2.3.2 Direccionamiento
-(Tabla de direccionamiento y su explicación)
+
+Teniendo en cuenta el subneteo realizado y la asignación de VLANs a los dispositivos en la red SOHO que se puede observar en la _Figura 2._, se procedió a hacer la asignación de direcciones IPv4, máscaras de subred, puertas de enlace predeterminadas y dirección IP del servidor DNS, a cada uno de los elementos de red de la tipología. Sin embargo, antes de hacer estas asignaciones en la simulación de Cisco Packet Tracer, se realizo una tabla de direccionamiento con toda la información, con el fin de planear con anterioridad y tener la información organizada para evitar posibles errores a la hora de configurar los dispositivos. Vale la pena aclarar que los hosts dentro de la red SOHO reciben dinámicamente toda esta información desde el servido DHCP. Por esta razón, estos dispositivos no tienen una dirección IPv4 asignada sino que tienen un mensaje como "DHCP_Server VLAN #". Aun así, las máscaras de subred, puertas de enlace predeterminadas y dirección IP del servidor DNS no cambian dentro de la misma VLAN, por lo que esas si se pueden observar en la tabla de la _Figura 7._
+
+<img width="619" alt="Screenshot 2024-09-29 at 3 08 58 PM" src="https://github.com/user-attachments/assets/3f127ce9-6200-4edd-b837-18bad8818457">
+
+_Figura 7. Tabla de direccionamiento_
 
 ## 3. Configuración y verificación
 (TODAS las configuraciones. Con las preguntas que hay en procedimiento. (FALTAN SUBTITULOS TODAVIA))
