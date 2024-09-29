@@ -84,9 +84,9 @@ Como se puede intuir a partir de los nombres de cada VLAN, la VLAN Guest, esta d
 En cuanto a la VLAN Native mantiene la compatibilidad con el tráfico sin etiquetar de modelos anteriores común a las situaciones de LAN antiguas. 
 Ahora cada una de estas redes tenía un requerimiento de cantidad de clientes por cada red:
 
-![Imagen de WhatsApp 2024-09-28 a las 11 11 02_810bfd41](https://github.com/user-attachments/assets/b2c938fd-c703-4d0a-8a05-777bc740df73)
+<img width="673" alt="Screenshot 2024-09-29 at 12 58 07 PM" src="https://github.com/user-attachments/assets/2a8f8363-1a8a-4166-9083-736b78189e0d">
 
-_Figura.6 Tabla de Subneteo_
+_Figura.6 Tabla de subneteo_
 
 Hay que tener en cuenta que la red es una IPv4 Clase B la cual puede asignar hasta 65534 IPv4, asi que se podían usar los espacios desde 172.19.0.0 hasta 172.19.255.255.
 
@@ -194,7 +194,9 @@ Luego de ese proceso nuevamente se paso a escoger los rangos de IPv4 de la VLAN 
 
 172.19.99.0 – 172.19.99.255 VLAN 99
 
-Ahora una vez terminado la designación de IP de las redes VLAN de la red SOHO aun quedo por hacerse el Subneteo de la red de internet y la red de los servidores, y esto se hace ya que tanto la red de internet como la de los servidores están usando IPv4 publica, asi que para no desperdiciar espacio de red se hace el subneteo y este proceso es exactamente el mismo que en los ejercicios anteriores pero nuevamente el requerimiento cambio y ahora tanto la IPv4 y la máscara de subred también cambio ya que es una red diferente
+Ahora, una vez terminado la designación de IP de las redes VLAN de la red SOHO se hizo el subneteo de la red de internet y la red de los servidores. Esto se hizo porque en un mismo router no puede tener más de una interfaz dentro de la misma subred, debido a que esto sería ineficiente y evitaría que cada interfaz tuviera su propio dominio broadcast, además de que el subneteo permitió disminuir el desperdicio de espacio de red, ya que tanto la red de internet como la de los servidores usan direcciones IPv4 públicas. El proceso que se llevó a cabo fue exactamente el mismo que en los ejercicios anteriores pero nuevamente el requerimiento y la red inicial cambiaron, por lo que la IPv4 y la máscara de subred también cambiaron.
+
+**Internet:**
 
 IPv4 = 11.31.8.0/24
 
@@ -234,9 +236,39 @@ Ya realizado este procedimiento ahora se procedió a escoger los rangos de IPv4.
 
 11.31.8.252 - 11.31.8.255
 
-Ya teniendo el subneteo del internet lo siguiente que se paso a hacer fue el Subneteo a la red de servidores ya que estos también tienen una IPv4 publica siguiendo los mismos pasos.
+Ya teniendo el subneteo del internet lo siguiente que se paso a hacer fue el subneteo a la red de servidores ya que estos también tienen una IPv4 publica siguiendo los mismos pasos.
 
-En este caso se tenían los mismos requerimientos de 2 IPv4 disponibles para las conexiones
+En este caso, se requerían dos subredes: una con 4 direcciones disponibles (conexión entre R_Servers y SW_DMZ, y servidores DNS y WEB) y otra con 2 (conexión entre R_Servers y ISP_TX).
+
+**Servers1:**
+
+IPv4 = 161.130.4.0/24
+
+Vieja mascara de subred = 255.255.255.0
+
+2 = 10 -> 3 Bits
+
+Nueva mas cara de subred = 255.255.255.252 = 11111111.11111111.11111111.11111000
+
+Tamaño de la red = (2^3)-2 = 6 IPv4
+
+Subredes = 2^5 = 32
+
+Incremento de 8 para cambiar entre una subred y otra
+
+Ya realizado este procedimiento ahora se procedió a escoger los rangos de IPv4.
+
+161.130.4.0 - 161.130.4.7 -> R_Servers con SW_DMZ y servidores DNS y WEB
+
+161.130.4.8 - 161.130.4.15
+
+.
+
+.
+
+.
+
+**Servers2:**
 
 IPv4 = 161.130.4.0/24
 
@@ -258,25 +290,19 @@ Ya realizado este procedimiento ahora se procedió a escoger los rangos de IPv4.
 
 161.130.4.4 - 161.130.4.7
 
-161.130.4.8 - 161.130.4.11
-
-161.130.4.12 - 161.130.4.15
-
 .
 
 .
 
 .
 
-161.130.4.252 - 161.130.4.255
-
-Una vez que se realizó el subneteo a todas las redes lo siguiente es configurar los switches para para poder hacer las VLAN y configurar el subneteo, ese procedimiento se encuentra a continuación en _#3. Configuración y verificación._
+161.130.4.252 - 161.130.4.255 -> R_Servers con ISP_TX
 
 
-(Procedimiento detallado de como se hizo el subneteo. Imagen de la tabla de subneteo)
+Una vez que se realizó el subneteo a todas las redes lo siguiente es configurar los switches para para poder hacer las VLAN y configurar el subneteo, ese procedimiento se encuentra a continuación en la sección _#3. Configuración y verificación._
 
 #### 2.3.2 Direccionamiento
-(Tabla de direccionamiento y su explicacion)
+(Tabla de direccionamiento y su explicación)
 
 ## 3. Configuración y verificación
 (TODAS las configuraciones. Con las preguntas que hay en procedimiento. (FALTAN SUBTITULOS TODAVIA))
