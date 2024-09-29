@@ -320,6 +320,89 @@ Teniendo en cuenta el subneteo realizado y la asignación de VLANs a los disposi
 _Figura 9. Tabla de direccionamiento_
 
 ## 3. Configuración y verificación
+
+### 3.1 Configuración básica
+
+Para la configuración básica, en primer lugar, para los switches y routers se siguió la lista de pasos propuesta en las notas de clase que se observa a continuación. [2]
+
+<img width="484" alt="Screenshot 2024-09-29 at 3 51 37 PM" src="https://github.com/user-attachments/assets/214fba45-1478-43e9-9eaf-8ecbb534e8c8">
+
+_Figura 10. Pasos para configuración básica de switches y routers_
+
+En segundo lugar, tanto para el controlador de LAN inalámbrica, el access point, los servidores y hosts, se les asignó de manera estática sus respectivas direcciones IPv4, máscaras de subred, puertas de enlace predeterminadas y dirección IP del servidor DNS, las cuales se habían establecido anteriormente en la tabla de direccionamiento.
+
+#### 3.1.1 Controlador de switches y routers
+
+Debido a que los switches y los routers, en la vida real, no tienen una interfaz de linea de comando, para configurar estos dispositivos fue necesario utilizar un computador personal y contectarlo con un cable de consola al dispositivo. Una vez hecha la conexión, se abrió la terminal del computador, en donde se ingresaron unos comandos como los que se pueden ver a continuación para hacer las configuraciones básicas necesarias para los switches y routers. De esta manera se les asignó a los dispositivos un hostname, una contraseña de consola, una contraseña de Telnet, una contraseña de Enable, un banner y una puerta de enlace predeterminada. Así mismo, también se activaron los puertos necesarios, se le asignaron direcciones IP y máscaras de subred a los puertos de los routers y guardo la configuración.
+
+enable
+
+config terminal
+
+hostname "Nombre"
+
+enable secret Cisco1
+
+line console 0 
+
+password Cisco1
+
+login
+
+line vty 0 15
+
+password Cisco1
+
+login
+
+exit
+
+banner motd #Soy el switch/router "Nombre"
+
+interface range fa0/1-24
+
+no shutdown
+
+**Para switches:**
+
+ip default-gateway 161.130.4.1
+
+**Para routers:**
+
+interface Se0/0/0
+
+no shutdown
+
+ip address 161.130.4.1 255.255.255.248
+
+**Guardar cambios:**
+
+copy running-config startup-config
+
+Esto es una idea muy general de los comandos necesarios para hacer la configuración básica de los switches y routers, sin embargo en la tarea habrá un archivo txt con los comandos más específicos.
+
+#### 3.1.2 Controlador de LAN inalámbrica y access point
+
+
+
+#### 3.1.3 Servidores
+
+#### 3.1.4 Hosts
+
+### 3.2 Configuración avanzada y creación de VLANs
+
+#### 3.2.1 Configuración avanzada controlador de LAN inalámbrica y access point
+
+#### 3.2.2 Configuración avanzada servidor DHCP
+
+#### 3.2.3 Configuración avanzada servidor DNS y servidor web
+
+#### 3.2.4 Configuración avanzada switches
+
+#### 3.2.5 Configuración avanzada routers
+
+### 3.3 Verificación
+
 (TODAS las configuraciones. Con las preguntas que hay en procedimiento. (FALTAN SUBTITULOS TODAVIA))
 
 ## 4. Resultados y análisis
@@ -334,4 +417,4 @@ _Figura 9. Tabla de direccionamiento_
 ## Referencias
 [1] Howard. “Construyendo una red SOHO robusta: dispositivos esenciales y guía de configuración | Comunidad FS”. Knowledge. Accedido el 25 de septiembre de 2024. [En línea]. Disponible: https://community.fs.com/es/article/what-is-a-small-office-home-office-soho-network-and-how-to-set-up-one.html
 
-
+[2] J. M. Aranda, "Lecture#3-Part-2", Cisco Switch - Basic configuration. Slides, Chía, Colombia, Content Library.
