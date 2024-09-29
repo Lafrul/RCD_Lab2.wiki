@@ -86,7 +86,7 @@ Ahora cada una de estas redes tenía un requerimiento de cantidad de clientes po
 
 ![Imagen de WhatsApp 2024-09-28 a las 11 11 02_810bfd41](https://github.com/user-attachments/assets/b2c938fd-c703-4d0a-8a05-777bc740df73)
 
-_Figura.6 Tablan de Subneteo_
+_Figura.6 Tabla de Subneteo_
 
 Hay que tener en cuenta que la red es una IPv4 Clase B la cual puede asignar hasta 65534 IPv4, asi que se podían usar los espacios desde 172.19.0.0 hasta 172.19.255.255.
 
@@ -125,17 +125,34 @@ En, este caso el ultimo uno traducido a decimal es 4, asi que el incremento para
 Una vez claro eso, se paso a escoger los rangos de IPv4 para la VLAN 20 y 40
 
 172.19.0.0 – 172.19.3.255
+
 172.19.4.0 – 172.19.7.255
+
 172.19.8.0 – 172.19.11.255
+
 172.19.12.0 – 172.19.15.255
+
 172.19.16.0 – 172.19.19.255
+
 172.19.20.0 – 172.19.23.255 -> VLAN 20
+
 .
+
 .
+
 .
+
 172.19.40.0 – 172.19.43.255 -> VLAN 40
+
 172.19.44.0 – 172.19.47.255
+
 172.19.48.0 – 172.19.51.255
+
+.
+
+.
+
+.
 
 Ese mismo proceso se tuvo que hacer para la VLAN 55 y 99 pero en el caso de esas dos VLAN se dio un requerimiento de espacio diferente, que fue de 254 IPv4, a continuación, se mostrara el proceso que se hizo.
 
@@ -156,15 +173,25 @@ Cantidad de subredes = 2^8 = 256 Subredes
 Luego de ese proceso nuevamente se paso a escoger los rangos de IPv4 de la VLAN 55 y 99
 
 172.19.0.0 – 172.19.0.255
+
 172.19.1.0 – 172.19.1.255
+
 172.19.2.0 – 172.19.2.255
+
 .
+
 .
+
 .
+
 172.19.55.0 – 172.19.55.255 VLAN 55
+
 .
+
 .
+
 .
+
 172.19.99.0 – 172.19.99.255 VLAN 99
 
 
