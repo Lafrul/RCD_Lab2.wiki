@@ -329,11 +329,11 @@ Para la configuración básica, en primer lugar, para los switches y routers se 
 
 _Figura 10. Pasos para configuración básica de switches y routers_
 
-En segundo lugar, tanto para el controlador de LAN inalámbrica, el access point, los servidores y hosts, se les asignó de manera estática sus respectivas direcciones IPv4, máscaras de subred, puertas de enlace predeterminadas y dirección IP del servidor DNS, las cuales se habían establecido anteriormente en la tabla de direccionamiento.
+En segundo lugar, tanto para el controlador de LAN inalámbrica, el access point y los servidores, se les asignó de manera estática sus respectivas direcciones IPv4, máscaras de subred, puertas de enlace predeterminadas y dirección IP del servidor DNS, las cuales se habían establecido anteriormente en la tabla de direccionamiento. Por último, se activo el DHCP de los hosts para que recibieran esta información de manera dinámica.
 
 #### 3.1.1 Controlador de switches y routers
 
-Debido a que los switches y los routers, en la vida real, no tienen una interfaz de linea de comando, para configurar estos dispositivos fue necesario utilizar un computador personal y contectarlo con un cable de consola al dispositivo. Una vez hecha la conexión, se abrió la terminal del computador, en donde se ingresaron unos comandos como los que se pueden ver a continuación para hacer las configuraciones básicas necesarias para los switches y routers. De esta manera se les asignó a los dispositivos un hostname, una contraseña de consola, una contraseña de Telnet, una contraseña de Enable, un banner y una puerta de enlace predeterminada. Así mismo, también se activaron los puertos necesarios, se le asignaron direcciones IP y máscaras de subred a los puertos de los routers y guardo la configuración.
+Debido a que los switches y los routers, en la vida real, no tienen una interfaz de linea de comando, para configurar estos dispositivos fue necesario utilizar un computador personal y contectarlo con un cable de consola al dispositivo. Una vez hecha la conexión, se abrió la terminal del computador, en donde se ingresaron unos comandos como los que se pueden ver a continuación para hacer las configuraciones básicas necesarias para los switches y routers. De esta manera se les asignó a los dispositivos un hostname, una contraseña de consola, una contraseña de Telnet, una contraseña de Enable, un banner y una puerta de enlace predeterminada. Así mismo, también se activaron los puertos necesarios, se le asignaron direcciones IP y máscaras de subred a los puertos de los routers y guardo la configuración. [2]
 
 enable
 
@@ -379,7 +379,7 @@ ip address 161.130.4.1 255.255.255.248
 
 copy running-config startup-config
 
-Esto es una idea muy general de los comandos necesarios para hacer la configuración básica de los switches y routers, sin embargo en la tarea habrá un archivo txt con los comandos más específicos.
+Esto es una idea muy general de los comandos necesarios para hacer la configuración básica de los switches y routers, sin embargo en la tarea habrá un archivo txt con los comandos más específicos. [2]
 
 #### 3.1.2 Controlador de LAN inalámbrica y access point
 
@@ -428,6 +428,18 @@ _Figura 18. Asignación de puerta de enlace predeterminada servidor web_
 _Figura 19. Asignación de puerta de enlace predeterminada servidor web_
 
 #### 3.1.4 Hosts
+
+Debido a que a los hosts que se encuentran dentro de la red SOHO se les asignó dinámicamente la dirección IPv4, máscara de subred, puerta de enlace predeterminada y dirección IP del servidor DNS. Gracias a esto, la configuración básica de los hosts consistió simplemente en activar el DHCP en la aplicación de _IP Configuration_ que se encuentra en el desktop de cada uno de los dispositivos.
+
+<img width="692" alt="Screenshot 2024-09-29 at 4 45 35 PM" src="https://github.com/user-attachments/assets/49ed769b-b185-4021-9a4c-42556018bc7f">
+
+_Figura 20. Activación DHCP hosts_
+
+Para las impresoras, sin embargo, debido a que no tienen una pestaña de desktop, el DHCP se les activó en la ventana de _config_ en la sección de _Global settings_.
+
+<img width="694" alt="Screenshot 2024-09-29 at 4 48 20 PM" src="https://github.com/user-attachments/assets/967ce35e-e8b8-45b8-96c8-b78e93a85084">
+
+_Figura 21. Activación DHCP impresoras_
 
 ### 3.2 Configuración avanzada y creación de VLANs
 
