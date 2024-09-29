@@ -74,7 +74,7 @@ Y por ultimo la tipologia WAN, que es toda la red incluyendo los ISP que simular
 Ahora necesitábamos diferentes redes para que ciertos grupos pudieran a acceder a ciertos permisos dentro de la red, pero en un caso real seria demasiado caro hacer tantas redes, asi que aquí entro el uso de las VLAN. Una VLAN es una colección de computadoras en una o varias LAN que se agrupan en un solo dominio de difusión, independientemente de su ubicación física, oh descrito de otra forma es una red LAN (o WLAN) dentro de una red LAN (o WLAN) osea una red virtual, asi que de una red LAN se pueden formar varias redes VLAN.
 Se configuraron las siguientes 5 VLAN en nuestra red SOHO:
 
-   • Guest (Invitados) VLAN ID 20
+ • Guest (Invitados) VLAN ID 20
  • Internal (Interno) VLAN ID 40
  • TI Staff VLAN ID 55
  • Native (Nativa) VLAN ID 99
@@ -89,23 +89,84 @@ Ahora cada una de estas redes tenía un requerimiento de cantidad de clientes po
 _Figura.6 Tablan de Subneteo_
 
 Hay que tener en cuenta que la red es una IPv4 Clase B la cual puede asignar hasta 65534 IPv4, asi que se podían usar los espacios desde 172.19.0.0 hasta 172.19.255.255.
+
 Una vez se tuvieron claros los requerimientos se hizo el siguiente calculo para poder asignar los intervalos de IP a cada VLAN:
 
-![image](https://github.com/user-attachments/assets/3770dff3-4010-438b-b362-06a5f07ccb26)
 
-_Figura.7 VLAN 20 y 40_
+Lo primero que se hizo fue tomar el numero de usuarios o de IP que se requería para la red y pasarlo a binario 
 
-Como se puede observar en la _Figura. 6 VLAN 20 y 40_, lo primero que se hizo fue pasar la cantidad de IP requeridas a binario para saber cuántos bits ocupa en este caso ocupa 10 bits, luego con la mascara de subred la pasamos a binario, y como sabemos requerimos 10 bits de espacio en la sub red, y ya que tenemos 16 bits de espacio libre (los bits que están en 0) entonces nos sobran 6 bits, esos bits los cambiamos a unos, estos unos deben ir seguidos, ahora nuestra nueva mascara de subred es 255.255.252.0 y tendrá un incremento de 4 para cada cambio de subred como se puede ver en la _Figura. 6 VLAN 20 y 40_.
+1022 = 1111111110
 
-Muy bien ahora, para ver cuantas subredes se podían tener lo que se hizo fue calcular 2^6 donde 6 es el número de bits que cambiamos de 0 a 1 y el resultado de esto fue 64, asi que se pueden hacer un total de 64 subredes con 1022 IPv4 disponibles, por cierto, para calcular el espacio o número de IPv4 disponibles en la red es con tomando la cantidad de 0 que tiene la máscara de subred que en este caso son 10, asi que se hace el siguiente calculo (2^10)-2 = 1022 IPv4 disponibles.
+Y como se puede observar cuando pasamos ese numero a binario se puede notar que tiene una longitud de 10 bits.
 
-Una vez realizado lo anterior, se hizo una lista de las IPv4 de las subredes y se optó por tomar la IPv4 172.19.20.0 – 172.19.23.255 para la VLAN 20 y la IPv4 172.19.40.0 – 172.19.43.255 para la VLAN 40.
+Ya que se estaba trabajando sobre una IPv4 clase B entonces se tenia la siguiente mascara de subred
 
-![image](https://github.com/user-attachments/assets/43922358-216f-4258-abb2-f9c4332ccd5a)
+255.255.0.0 = 11111111.11111111.00000000.00000000
 
-_Figura.8 VLAN 55 y 99_
+Una vez se tuvo la mascara de subred en binario, se pudo observar que se tenia un espacio libre de 16 bits (los bits que están en 0) y ya que solo se necesitaban 10 bits los 6 bits restantes se pasaron a 1
 
-Ahora para la VLAN 55 y 99 se hizo el mismo proceso, pero con la diferencia que la máscara de subred ahora es 255.255.255.0 y el incremento es de 1 y se pueden tener hasta 256 subredes del mismo tamaño, pero aquí se tiene que tener cuidado con el incremento ya que no se puede hacer ese incremento para cambiar de subred ya que anteriormente ya se segmento el incremento en un incremento de 4 para cambiar de subred, asi que si hacemos el incremento de 1 en 1 en cada subred puede que cause un error, asi que se tuvo que escoger el rango de IPv4 dentro de los rangos anteriormente establecidos, afortunadamente los rangos que se dieron anteriormente coincidieron con la ID de las VLAN, siendo la IPv4 para la VLAN 55 172.19.55.0 - 172.19.55.255 y para la VLAN 99 172.19.99.0 - 172.19.99.255
+11111111.11111111.11111100.00000000 = 255.255.252.0
+
+Una vez se realizo ese paso se nuestra mascara de subred cambio, ahora para averiguar el tamaño de la subred se elevo dos a la cantidad de 0 en la mascara de subred, en este caso 10 y se le resto 2
+
+(2^10)-2 = 1022
+
+En este caso el resultado fue exactamente lo que se requería, pero no en todos los casos puede ser exacto, pero eso no es un problema ya que las IPv4 restantes se pueden dejar para un crecimiento futuro en la red.
+
+Ahora para saber cuantas subredes del mismo tamaño se podían tener se elevo 2 al numero de 1 que se agregaron a la subred, en este caso se agregar 6 unos a la máscara de subred
+
+2^6=64 subredes
+
+El resultado obtenido fueron 64 subredes, ahora para el rango entre una subred y otra se toma el ultimo 1 de la mascará de subred y ese número se pasa a binario, el número que dé será el incremento para el cambio de una subred a otra
+
+11111111.11111111.11111100.00000000
+
+En, este caso el ultimo uno traducido a decimal es 4, asi que el incremento para cambiar de una subred a otra fue de 4.
+Una vez claro eso, se paso a escoger los rangos de IPv4 para la VLAN 20 y 40
+
+172.19.0.0 – 172.19.3.255
+172.19.4.0 – 172.19.7.255
+172.19.8.0 – 172.19.11.255
+172.19.12.0 – 172.19.15.255
+172.19.16.0 – 172.19.19.255
+172.19.20.0 – 172.19.23.255 -> VLAN 20
+.
+.
+.
+172.19.40.0 – 172.19.43.255 -> VLAN 40
+172.19.44.0 – 172.19.47.255
+172.19.48.0 – 172.19.51.255
+
+Ese mismo proceso se tuvo que hacer para la VLAN 55 y 99 pero en el caso de esas dos VLAN se dio un requerimiento de espacio diferente, que fue de 254 IPv4, a continuación, se mostrara el proceso que se hizo.
+
+254 = 11111110 -> 8 Bits
+
+Vieja mascara de subred = 255.255.0.0 = 11111111.11111111.00000000.00000000
+
+Nueva mascara de subred = 255.255.255.0 = 11111111.11111111.11111111.00000000
+
+Incremento para cambio de subred = 11111111.11111111.11111111.00000000
+
+El incremento para cambiar entre subredes es de 1
+
+Tamaño de la subred = (2^8)-2 = 254
+
+Cantidad de subredes = 2^8 = 256 Subredes
+
+Luego de ese proceso nuevamente se paso a escoger los rangos de IPv4 de la VLAN 55 y 99
+
+172.19.0.0 – 172.19.0.255
+172.19.1.0 – 172.19.1.255
+172.19.2.0 – 172.19.2.255
+.
+.
+.
+172.19.55.0 – 172.19.55.255 VLAN 55
+.
+.
+.
+172.19.99.0 – 172.19.99.255 VLAN 99
+
 
 
 (Procedimiento detallado de como se hizo el subneteo. Imagen de la tabla de subneteo)
