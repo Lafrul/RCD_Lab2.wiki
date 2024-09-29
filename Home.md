@@ -53,8 +53,6 @@ _Figura 3. Servers_
 
 _Figura 4. Internet_
 
-(Foto de la tipología que nos dio el profesor. Cuales solo dispositivos de capa 2, capa 3, etc. Cuales dispositivos son nodos intermedios y cuales terminales. Dentro de que red estan los dispositivos (unos routers pertenecen a 2: por ejemplo ISP_BOG esta en la red de internet y en la wan).) 
-
 ### 2.2 Sala de redes
 (Que hay en cada rack. Como estan conectados entre si los patchPannels de interconexion. Imagen de racks y de la sala)
 
@@ -90,8 +88,9 @@ _Figura.6 Tabla de subneteo_
 
 Hay que tener en cuenta que la red es una IPv4 Clase B la cual puede asignar hasta 65534 IPv4, asi que se podían usar los espacios desde 172.19.0.0 hasta 172.19.255.255.
 
-Una vez se tuvieron claros los requerimientos se hizo el siguiente calculo para poder asignar los intervalos de IP a cada VLAN:
+Una vez se tuvieron claros los requerimientos se hizo el siguiente cálculo para poder asignar los intervalos de IP a cada VLAN:
 
+**VLANs 20 y 40:**
 
 Lo primero que se hizo fue tomar el numero de usuarios o de IP que se requería para la red y pasarlo a binario 
 
@@ -107,7 +106,7 @@ Una vez se tuvo la mascara de subred en binario, se pudo observar que se tenia u
 
 11111111.11111111.11111100.00000000 = 255.255.252.0
 
-Una vez se realizo ese paso se nuestra mascara de subred cambio, ahora para averiguar el tamaño de la subred se elevo dos a la cantidad de 0 en la mascara de subred, en este caso 10 y se le resto 2
+Una vez se realizó ese paso se nuestra mascara de subred cambio, ahora para averiguar el tamaño de la subred se elevo dos a la cantidad de 0 en la mascara de subred, en este caso 10 y se le resto 2
 
 (2^10)-2 = 1022
 
@@ -115,7 +114,7 @@ En este caso el resultado fue exactamente lo que se requería, pero no en todos 
 
 Ahora para saber cuantas subredes del mismo tamaño se podían tener se elevo 2 al numero de 1 que se agregaron a la subred, en este caso se agregar 6 unos a la máscara de subred
 
-2^6=64 subredes
+2^6 = 64 subredes
 
 El resultado obtenido fueron 64 subredes, ahora para el rango entre una subred y otra se toma el ultimo 1 de la mascará de subred y ese número se pasa a binario, el número que dé será el incremento para el cambio de una subred a otra
 
@@ -169,6 +168,8 @@ El incremento para cambiar entre subredes es de 1
 Tamaño de la subred = (2^8)-2 = 254
 
 Cantidad de subredes = 2^8 = 256 Subredes
+
+**VLANs 55 y 99:**
 
 Luego de ese proceso nuevamente se paso a escoger los rangos de IPv4 de la VLAN 55 y 99
 
