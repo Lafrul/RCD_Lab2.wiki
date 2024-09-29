@@ -234,6 +234,44 @@ Ya realizado este procedimiento ahora se procedió a escoger los rangos de IPv4.
 
 11.31.8.252 - 11.31.8.255
 
+Ya teniendo el subneteo del internet lo siguiente que se paso a hacer fue el Subneteo a la red de servidores ya que estos también tienen una IPv4 publica siguiendo los mismos pasos.
+
+En este caso se tenían los mismos requerimientos de 2 IPv4 disponibles para las conexiones
+
+IPv4 = 161.130.4.0/24
+
+Vieja mascara de subred = 255.255.255.0
+
+2 = 10 -> 2 Bits
+
+Nueva mas cara de subred = 255.255.255.252 = 11111111.11111111.11111111.11111100
+
+Tamaño de la red = (2^2)-2 = 2 IPv4
+
+Subredes = 2^6 = 64
+
+Incremento de 4 para cambiar entre una subred y otra
+
+Ya realizado este procedimiento ahora se procedió a escoger los rangos de IPv4.
+
+161.130.4.0 - 161.130.4.3
+
+161.130.4.4 - 161.130.4.7
+
+161.130.4.8 - 161.130.4.11
+
+161.130.4.12 - 161.130.4.15
+
+.
+
+.
+
+.
+
+161.130.4.252 - 161.130.4.255
+
+Una vez que se realizó el Subneteo a todas las redes lo siguiente es configurar los switches para para poder hacer las VLAN y configurar el subneteo, ese procedimiento esta en el siguiente subtema
+
 
 (Procedimiento detallado de como se hizo el subneteo. Imagen de la tabla de subneteo)
 
