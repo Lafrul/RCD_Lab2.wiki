@@ -445,6 +445,10 @@ _Figura 21. Activación DHCP impresoras_
 
 #### 3.2.1 Configuración avanzada controlador de LAN inalámbrica y access point
 
+Para configurar el WLC se tuvo que acceder a la dirección IPv4 del dispositivo desde un computador e iniciar sesión con el usuario admin y la contraseña Cisco1. De esta manera se puede acceder a la herramienta de configuración avanzada del WLC. Estando dentro de la herramienta, el primer paso fue crear las 3 VLANs a las que se iban a conectar la tablet, la laptop y el celular (VLAN20, VLAN40 y VLAN55). Esto se hizo ingresando a la sección _Interfaces_ en la ventana de _Controller_. Ahí se crearon 3 interfaces nuevas a las que se les asignó el identificador de VLAN, la dirección IP, la máscara de subred y la puerta de enlace predeterminada de la VLAN, y la dirección IP del servidor DHCP. [5]
+
+Después de haber creado las VLANs, se abrió la sección _WLANs_ de la ventana con el mismo nombre y se crearon 3 WLANs, una por VLAN.
+
 #### 3.2.2 Configuración avanzada servidor DHCP
 
 #### 3.2.3 Configuración avanzada servidor DNS y servidor web
@@ -470,3 +474,9 @@ _Figura 21. Activación DHCP impresoras_
 [1] Howard. “Construyendo una red SOHO robusta: dispositivos esenciales y guía de configuración | Comunidad FS”. Knowledge. Accedido el 25 de septiembre de 2024. [En línea]. Disponible: https://community.fs.com/es/article/what-is-a-small-office-home-office-soho-network-and-how-to-set-up-one.html
 
 [2] J. M. Aranda, "Lecture#3-Part-2", Cisco Switch - Basic configuration. Slides, Chía, Colombia, Content Library.
+
+[3] VEYHURDAM Training. How to Setup Cisco WLC 3504 on Packet Tracer. (20 de agosto de 2020). Accedido el 29 de septiembre de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=AHgIiFax9t4
+
+[4] Dhulfiqar Zoltan. (CCNP ENCOR v8) 20.2.1 Packet Tracer - Configure a Basic WLAN on the WLC. (21 de julio de 2021). Accedido el 29 de septiembre de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=DXe4WymPApI
+
+[5] Keith Barker - The OG of IT. Cisco Wireless LAN Controller (WLC) Interface Groups. (1 de agosto de 2020). Accedido el 29 de septiembre de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=BYL5Ud8ABvM
