@@ -270,7 +270,7 @@ Ya realizado este procedimiento ahora se procedió a escoger los rangos de IPv4.
 
 161.130.4.252 - 161.130.4.255
 
-Una vez que se realizó el Subneteo a todas las redes lo siguiente es configurar los switches para para poder hacer las VLAN y configurar el subneteo, ese procedimiento esta en el siguiente subtema
+Una vez que se realizó el subneteo a todas las redes lo siguiente es configurar los switches para para poder hacer las VLAN y configurar el subneteo, ese procedimiento se encuentra a continuación en _#3. Configuración y verificación._
 
 
 (Procedimiento detallado de como se hizo el subneteo. Imagen de la tabla de subneteo)
