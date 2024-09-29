@@ -447,9 +447,16 @@ _Figura 21. Activación DHCP impresoras_
 
 Para configurar el WLC se tuvo que acceder a la dirección IPv4 del dispositivo desde un computador e iniciar sesión con el usuario admin y la contraseña Cisco1. De esta manera se puede acceder a la herramienta de configuración avanzada del WLC. Estando dentro de la herramienta, el primer paso fue crear las 3 VLANs a las que se iban a conectar la tablet, la laptop y el celular (VLAN20, VLAN40 y VLAN55). Esto se hizo ingresando a la sección _Interfaces_ en la ventana de _Controller_. Ahí se crearon 3 interfaces nuevas a las que se les asignó el identificador de VLAN, la dirección IP, la máscara de subred y la puerta de enlace predeterminada de la VLAN, y la dirección IP del servidor DHCP. [5]
 
-Después de haber creado las VLANs, se abrió la sección _WLANs_ de la ventana con el mismo nombre y se crearon 3 WLANs, una por VLAN.
+Después de haber creado las VLANs, se abrió la sección _WLANs_ de la ventana con el mismo nombre y se crearon 3 WLANs, una por VLAN. El proceso de la creación de WLANs consistió, primero, en asignarle un nombre de perfil y un SSID, así mismo como poner el estado de la WLAN en habilitado. Después, se seleccionó como la interfaz una de las VLANs que se crearon anteriormente y se habilitó el _FlexConnect_. Finalmente, se activó la seguridad de capa 2 tipo WPA2-PSK, se configuró como clave o _pre-shared key_ "Holamundo" y se guardo cada una de las WLANs.
+
+Habiendo hecho este procedimiento, la tablet, la laptop y el celular, finalmente, se pudieron conectar exitosamente a las WLANs respectivas según la VLAN a la que pertenecía el dispositivo.
+
+<img width="269" alt="Screenshot 2024-09-29 at 6 53 52 PM" src="https://github.com/user-attachments/assets/8a279616-b822-41d6-9777-c81a625a3252">
+
+_Figura 22. Conexiones al LAP_
 
 #### 3.2.2 Configuración avanzada servidor DHCP
+
 
 #### 3.2.3 Configuración avanzada servidor DNS y servidor web
 
