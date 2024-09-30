@@ -63,6 +63,60 @@ _Figura 5. Sala de redes_
 
 _Figura 6. Main Wiring Closet_
 
+Como se puede observar en la _Figura 6. Main Wiring Closet_ los elementos que se tienen en los rack son los siguientes:
+
+RACK 1
+
+ • Switch Red Unisabana
+
+ • WLC1
+
+ • Patch panel - A
+
+ • Patch panel - B
+
+ • Patch panel - C
+
+ • Router (R_SOHO)
+
+ • Switch Intranet
+
+ • Patch Panel Interconexión 1
+
+RACK 2
+
+ • Acess point (LAP)
+
+ • Router (ISP_BOG)
+
+ • Switch Intranet 2
+
+ • Patch Panel interconexión 2
+
+RACK 3
+
+ • Servidor (DHCP Server) 
+
+ • Router (ISP_NET)
+
+ • Switch Intranet 3
+
+ • Patch Panel interconexión 3
+
+RACK 4
+
+ • Servidor (Web Server) 
+
+ • Router (ISP_TX)
+
+ • Router Servers
+
+ • Switch DMZ
+
+ • Patch Panel interconexión 4
+
+Cabe aclarar que no todos los dispositivos de red que están en el rack que se utilizaron
+
 ![image](https://github.com/user-attachments/assets/2313205d-aadc-45cc-82bd-c9a4f456f0d4)
 ![image](https://github.com/user-attachments/assets/f0f07672-adb6-4be7-a586-1fcdcd82abf5)
 
@@ -590,7 +644,15 @@ _Figura 33. Verificación asignación de VLANs en servidor DHCP_
 (TODO lo que pide en el pdf con las instrucciones del laboratorio)
 
 ## 5. Conclusiones, retos y recomendaciones
-(Con respecto a aspectos tecnicos y de trabajo en equipo)(Conclusiones del laboratorio)
+
+En este se enfocaba en dos principales objetivos, construir una red SOHO y VLAN por medio del subneteo y comunicar la red SOHO con la red de servidores convirtiendo la IPv4 privada de la red SOHO a una IPv4 Publica por medio de NAT.
+
+El objetivo propuesto se alcanzó exitosamente ya que la red SOHO se pudo comunicar con la red de Servidores y a la hora de comunicarse la red SOHO con la red de servidores la IPv4 Privada de servidores es traducida con NAT a una red pública antes de salir de la red SOHO.
+
+Algunos retos técnicos que se presentaron a la hora de realizar este laboratorio fueron en el Subneteo a la hora de asignar los rangos, este problema se identificó ya que algunos dispositivos no se podían comunicar con la red de servidores, una vez identificado este problema se procedió a elegir otro rango de IPv4.
+
+A pesar de algunos problemas técnicos a la hora de la elaboración de este el equipo logro de manera satisfactoria el cometido.
+
 
 ## Referencias
 [1] Howard. “Construyendo una red SOHO robusta: dispositivos esenciales y guía de configuración | Comunidad FS”. Knowledge. Accedido el 25 de septiembre de 2024. [En línea]. Disponible: https://community.fs.com/es/article/what-is-a-small-office-home-office-soho-network-and-how-to-set-up-one.html
