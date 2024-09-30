@@ -2,7 +2,7 @@
 ## 1. Introducción
 El internet se ha vuelto una herramienta fundamental para casi todas las empresas ya que a través de este se realizan muchas de las operaciones más importantes de la empresa, funciones tales como la información de los empleados, información de la empresa y entre otras importantes funciones y a pesar de que esta información se puede guardar en un servidor, las empresas pequeñas no cuentan con ese tipo de presupuesto, así que por esa razón y otras mas existen las redes SOHO (Small Office Home Office).
 
-Una red SOHO se refiere a una conexión de red LAN ethernet por un cable o una combinación de conexiones por cable o inalámbricas estas redes suelen implicar a un número reducido de empleados, normalmente entre 1 y 10. Permite un flujo fluido de información y datos, lo que permite a los empleados colaborar eficazmente y acceder a recursos compartidos.
+Una red SOHO se refiere a una conexión de red LAN ethernet por un cable o una combinación de conexiones por cable o inalámbricas estas redes suelen implicar a un número reducido de empleados, normalmente entre 1 y 10. Permite un flujo fluido de información y datos, lo que permite a los empleados colaborar eficazmente y acceder a recursos compartidos [1].
 
 Comprendido lo anterior en este proyecto se encontrará el cómo se hizo y configuro una red SOHO, y como se conectó está a internet para llegar a un servidores en otro lugar, en otras palabras la configuración de una red WAN en la herramienta Cisco Packet Tracer y como se implemento el cableado estructurado, subneteo y la configuración de los dispositivos de internet.
 
@@ -63,7 +63,10 @@ _Figura 5. Sala de redes_
 
 _Figura 6. Main Wiring Closet_
 
-(Que hay en cada rack. Como estan conectados entre si los patchPannels de interconexion. Imagen de racks y de la sala)
+![image](https://github.com/user-attachments/assets/2313205d-aadc-45cc-82bd-c9a4f456f0d4)
+![image](https://github.com/user-attachments/assets/f0f07672-adb6-4be7-a586-1fcdcd82abf5)
+
+_Figura 7. Dispositivos y conexiones_
 
 ### 2.3 Tipología
 
@@ -71,7 +74,7 @@ En este proyecto se usaron tres tipos de red. El primero, son redes LAN donde un
 
 ![image](https://github.com/user-attachments/assets/d93fd559-7964-4a89-8f94-424b421ea8a8)
 
-_Figura 7. VLANs_
+_Figura 8. VLANs_
 
 Y por ultimo la tipologia WAN, que es toda la red incluyendo los ISP que simularon lo que es la red de internet
 (Que redes hay(WANs, LANs, SOHO, Interntet, Servidores))
@@ -93,7 +96,7 @@ Ahora cada una de estas redes tenía un requerimiento de cantidad de clientes po
 
 <img width="673" alt="Screenshot 2024-09-29 at 12 58 07 PM" src="https://github.com/user-attachments/assets/2a8f8363-1a8a-4166-9083-736b78189e0d">
 
-_Figura 8. Tabla de subneteo_
+_Figura 9. Tabla de subneteo_
 
 Hay que tener en cuenta que la red es una IPv4 Clase B la cual puede asignar hasta 65534 IPv4, asi que se podían usar los espacios desde 172.19.0.0 hasta 172.19.255.255.
 
@@ -313,11 +316,11 @@ Una vez que se realizó el subneteo a todas las redes lo siguiente es configurar
 
 #### 2.3.2 Direccionamiento
 
-Teniendo en cuenta el subneteo realizado y la asignación de VLANs a los dispositivos en la red SOHO que se puede observar en la _Figura 2._, se procedió a hacer la asignación de direcciones IPv4, máscaras de subred, puertas de enlace predeterminadas y dirección IP del servidor DNS, a cada uno de los elementos de red de la tipología. Sin embargo, antes de hacer estas asignaciones en la simulación de Cisco Packet Tracer, se realizo una tabla de direccionamiento con toda la información, con el fin de planear con anterioridad y tener la información organizada para evitar posibles errores a la hora de configurar los dispositivos. Vale la pena aclarar que los hosts dentro de la red SOHO reciben dinámicamente toda esta información desde el servido DHCP. Por esta razón, estos dispositivos no tienen una dirección IPv4 asignada sino que tienen un mensaje como "DHCP_Server VLAN #". Aun así, las máscaras de subred, puertas de enlace predeterminadas y dirección IP del servidor DNS no cambian dentro de la misma VLAN, por lo que esas si se pueden observar en la tabla de la _Figura 9._
+Teniendo en cuenta el subneteo realizado y la asignación de VLANs a los dispositivos en la red SOHO que se puede observar en la _Figura 2._, se procedió a hacer la asignación de direcciones IPv4, máscaras de subred, puertas de enlace predeterminadas y dirección IP del servidor DNS, a cada uno de los elementos de red de la tipología. Sin embargo, antes de hacer estas asignaciones en la simulación de Cisco Packet Tracer, se realizo una tabla de direccionamiento con toda la información, con el fin de planear con anterioridad y tener la información organizada para evitar posibles errores a la hora de configurar los dispositivos. Vale la pena aclarar que los hosts dentro de la red SOHO reciben dinámicamente toda esta información desde el servido DHCP. Por esta razón, estos dispositivos no tienen una dirección IPv4 asignada sino que tienen un mensaje como "DHCP_Server VLAN #". Aun así, las máscaras de subred, puertas de enlace predeterminadas y dirección IP del servidor DNS no cambian dentro de la misma VLAN, por lo que esas si se pueden observar en la tabla de la _Figura 11._
 
 <img width="619" alt="Screenshot 2024-09-29 at 3 08 58 PM" src="https://github.com/user-attachments/assets/3f127ce9-6200-4edd-b837-18bad8818457">
 
-_Figura 9. Tabla de direccionamiento_
+_Figura 11. Tabla de direccionamiento_
 
 ## 3. Configuración y verificación
 
@@ -327,7 +330,7 @@ Para la configuración básica, en primer lugar, para los switches y routers se 
 
 <img width="484" alt="Screenshot 2024-09-29 at 3 51 37 PM" src="https://github.com/user-attachments/assets/214fba45-1478-43e9-9eaf-8ecbb534e8c8">
 
-_Figura 10. Pasos para configuración básica de switches y routers_
+_Figura 11. Pasos para configuración básica de switches y routers_
 
 En segundo lugar, tanto para el controlador de LAN inalámbrica, el access point y los servidores, se les asignó de manera estática sus respectivas direcciones IPv4, máscaras de subred, puertas de enlace predeterminadas y dirección IP del servidor DNS, las cuales se habían establecido anteriormente en la tabla de direccionamiento. Por último, se activo el DHCP de los hosts para que recibieran esta información de manera dinámica.
 
