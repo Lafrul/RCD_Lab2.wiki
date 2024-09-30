@@ -640,6 +640,26 @@ _Figura 32. Verificación asignación de VLANs_
 
 _Figura 33. Verificación asignación de VLANs en servidor DHCP_
 
+#### 3.3.4 Conectividad VLANs
+
+Primero que todo, se verificó que los dispositivos dentro de una misma VLAN se pudieran comunicar entre sí. Esta verificación se realizó utilizando el el comando TCP/IP _ping_, como se puede ver a continuación.
+
+<img width="690" alt="Screenshot 2024-09-29 at 9 12 43 PM" src="https://github.com/user-attachments/assets/6015ba7b-d8d8-418d-8627-5c90dcf5deab">
+
+_Figura 34. Verificación conectividad dentro de la misma VLAN_
+
+Como se puede observar en la imagen, no hubo perdidas a la hora de mandar paquetes entre la PC1 y la PC3, por lo que se comprobó que hay conectividad.
+
+En segundo lugar, también se utilizó el mismo comando _ping_ para verificar que hubiera conectividad entre VLANs diferentes. Además, al verificar la conectividad entre dos VLANs, también se comprobó si tienen acceso a su puerta de enlace predeterminada, ya que los paquetes tuvieron que haber pasado por ahí para salir de una VLAN y entrar a la otra. El resultado de este proceso se puede observar en la siguiente imagen.
+
+<img width="689" alt="Screenshot 2024-09-29 at 9 18 45 PM" src="https://github.com/user-attachments/assets/2af8a91c-4d10-435e-ab8f-5103ffd3caba">
+
+_Figura 35. Verificación conectividad diferentes VLANs_
+
+Nuevamente se pudo observar que los paquetes llegaron de un dispositivo a otro (PC1 y PC4), lo que permitió comprobar que que hay conectividad entre VLANs y a sus respectivas puertas de enlace.
+
+#### 3.3.5
+
 ## 4. Resultados y análisis
 (TODO lo que pide en el pdf con las instrucciones del laboratorio)
 
@@ -652,7 +672,6 @@ El objetivo propuesto se alcanzó exitosamente ya que la red SOHO se pudo comuni
 Algunos retos técnicos que se presentaron a la hora de realizar este laboratorio fueron en el Subneteo a la hora de asignar los rangos, este problema se identificó ya que algunos dispositivos no se podían comunicar con la red de servidores, una vez identificado este problema se procedió a elegir otro rango de IPv4.
 
 A pesar de algunos problemas técnicos a la hora de la elaboración de este el equipo logro de manera satisfactoria el cometido.
-
 
 ## Referencias
 [1] Howard. “Construyendo una red SOHO robusta: dispositivos esenciales y guía de configuración | Comunidad FS”. Knowledge. Accedido el 25 de septiembre de 2024. [En línea]. Disponible: https://community.fs.com/es/article/what-is-a-small-office-home-office-soho-network-and-how-to-set-up-one.html
