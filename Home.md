@@ -485,7 +485,41 @@ _Figura 26. Sitio web lfcz.net_
 
 #### 3.2.4 Configuración avanzada switches
 
-#### 3.2.5 Configuración avanzada routers
+La configuración avanzada de los switches consistió en crear las VLANs 20, 40, 55 y 99, y asignarle algunos puertos a cada una. Esto fue posible con unos comandos como los que se pueden ver a continuación, sin embargo, vale la pena aclarar que la VLAN 99 al ser una VLAN troncal, no se le asigna directamente a puertos sino que, a los puertos que utilicen esa misma VLAN se les configura como puertos troncales. [8]
+
+vlan 20
+
+name Guest
+
+vlan 99
+
+name troncal
+
+exit
+
+interface range fa0/6-10
+
+switchport access vlan 20
+
+interface vlan 99
+
+ip address 172.19.99.2 255.255.255.0 
+
+no shutdown
+
+<img width="693" alt="Screenshot 2024-09-29 at 7 24 29 PM" src="https://github.com/user-attachments/assets/dec1805f-0f26-4893-ab59-c40a7239556d">
+
+_Figura 27. Switch 1 configurado_
+
+Además, también se activo el protocolo Per VLAN Rapid Spanning Tree en los switches 1, 2 y 3 para evitar que se formaran bucles en la red a la hora de los switches comunicarse entre sí. Para activar el protocolo se utilizaron los siguientes comandos. [8]
+
+spanning-tree mode rapid-pvst
+
+spanning-tree 20-99
+
+#### 3.2.5 Configuración avanzada routers (NAT y EIGRP)
+
+
 
 ### 3.3 Verificación
 
@@ -514,3 +548,5 @@ _Figura 26. Sitio web lfcz.net_
 [6] Network for you. DHCP Lab for Multiple VLAN in Packet Tracer | Networkforyou | CCNA 200-301. (28 de agosto de 2022). Accedido el 30 de septiembre de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=FvNVaEJc1xo
 
 [7] Expertvision. Simulating HTTP and DNS Server using Cisco Packet Tracer. (16 de marzo de 2022). Accedido el 30 de septiembre de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=rwdskbgypuo
+
+[8] CURSO CCNA CISCO. Per Vlan Spanning-Tree (PVST+) Secrets of Solution for Packet PVST 3.3.2.2. (12 de octubre de 2023). Accedido el 30 de septiembre de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=S_jacYYvoiE
