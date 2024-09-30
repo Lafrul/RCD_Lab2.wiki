@@ -564,6 +564,12 @@ _Figura 29. Verificación información de direccionamiento switch_
 
 _Figura 30. Verificación información de direccionamiento router_
 
+#### 3.3.2 Verificación DHCP
+
+La verificación del protocolo DHCP se hizo revisando detalladamente la configuración IP de cada uno de los dispositivos utilizaban ese servicio. Se revisó que la VLAN de cada nodo terminal coincidiera con su dirección IP, máscara de subred, puerta de enlace predeterminada y dirección del servidor DNS.
+
+
+
 ## 4. Resultados y análisis
 (TODO lo que pide en el pdf con las instrucciones del laboratorio)
 
