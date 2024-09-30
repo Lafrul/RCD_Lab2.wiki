@@ -554,7 +554,15 @@ no auto-summary
 
 #### 3.3.1 Switches y routers
 
-Para hacer una verificación general de la configuración de los routers y switches
+Para hacer una verificación general de la configuración de los routers y switches, nuevamente se conecto un computador por consola a los dispositivos y dentro de la terminal se utilizó el comando _show running-config_, el cual muestra los siguientes resultados.
+
+<img width="388" alt="Screenshot 2024-09-29 at 8 32 38 PM" src="https://github.com/user-attachments/assets/51406141-0d42-45ab-abf0-95d7f0221710">
+
+_Figura 29. Verificación información de direccionamiento switch_
+
+<img width="594" alt="Screenshot 2024-09-29 at 8 34 57 PM" src="https://github.com/user-attachments/assets/c7f8b57c-35ef-491f-b41d-b33f44a24cb5">
+
+_Figura 30. Verificación información de direccionamiento router_
 
 ## 4. Resultados y análisis
 (TODO lo que pide en el pdf con las instrucciones del laboratorio)
