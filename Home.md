@@ -316,11 +316,11 @@ Una vez que se realizó el subneteo a todas las redes lo siguiente es configurar
 
 #### 2.3.2 Direccionamiento
 
-Teniendo en cuenta el subneteo realizado y la asignación de VLANs a los dispositivos en la red SOHO que se puede observar en la _Figura 2._, se procedió a hacer la asignación de direcciones IPv4, máscaras de subred, puertas de enlace predeterminadas y dirección IP del servidor DNS, a cada uno de los elementos de red de la tipología. Sin embargo, antes de hacer estas asignaciones en la simulación de Cisco Packet Tracer, se realizo una tabla de direccionamiento con toda la información, con el fin de planear con anterioridad y tener la información organizada para evitar posibles errores a la hora de configurar los dispositivos. Vale la pena aclarar que los hosts dentro de la red SOHO reciben dinámicamente toda esta información desde el servido DHCP. Por esta razón, estos dispositivos no tienen una dirección IPv4 asignada sino que tienen un mensaje como "DHCP_Server VLAN #". Aun así, las máscaras de subred, puertas de enlace predeterminadas y dirección IP del servidor DNS no cambian dentro de la misma VLAN, por lo que esas si se pueden observar en la tabla de la _Figura 11._
+Teniendo en cuenta el subneteo realizado y la asignación de VLANs a los dispositivos en la red SOHO que se puede observar en la _Figura 2._, se procedió a hacer la asignación de direcciones IPv4, máscaras de subred, puertas de enlace predeterminadas y dirección IP del servidor DNS, a cada uno de los elementos de red de la tipología. Sin embargo, antes de hacer estas asignaciones en la simulación de Cisco Packet Tracer, se realizo una tabla de direccionamiento con toda la información, con el fin de planear con anterioridad y tener la información organizada para evitar posibles errores a la hora de configurar los dispositivos. Vale la pena aclarar que los hosts dentro de la red SOHO reciben dinámicamente toda esta información desde el servido DHCP. Por esta razón, estos dispositivos no tienen una dirección IPv4 asignada sino que tienen un mensaje como "DHCP_Server VLAN #". Aun así, las máscaras de subred, puertas de enlace predeterminadas y dirección IP del servidor DNS no cambian dentro de la misma VLAN, por lo que esas si se pueden observar en la tabla de la _Figura 10._
 
 <img width="619" alt="Screenshot 2024-09-29 at 3 08 58 PM" src="https://github.com/user-attachments/assets/3f127ce9-6200-4edd-b837-18bad8818457">
 
-_Figura 11. Tabla de direccionamiento_
+_Figura 10. Tabla de direccionamiento_
 
 ## 3. Configuración y verificación
 
@@ -390,17 +390,17 @@ Para configurar el WLC o controlador de LAN inalámbrica, se le asignó su direc
 
 <img width="692" alt="Screenshot 2024-09-29 at 4 23 47 PM" src="https://github.com/user-attachments/assets/6961be08-e523-4540-9839-930070e7aedd">
 
-_Figura 11. Configuración básica WLC_
+_Figura 12. Configuración básica WLC_
 
 El LAP o lightweight access point se configuró de manera muy similar, ingresando la puerta de enlace predeterminada en la sección de _Global settings_ de la ventana de _config_, y la dirección IPv4 y máscara de subred en la sección de _Interface GigabitEthernet0_ en la ventana de _config_.
 
 <img width="692" alt="Screenshot 2024-09-29 at 4 28 31 PM" src="https://github.com/user-attachments/assets/439ab2dd-5bb9-4335-b3d8-82851f42e4e0">
 
-_Figura 12. Asignación de puerta de enlace predeterminada LAP_
+_Figura 13. Asignación de puerta de enlace predeterminada LAP_
 
 <img width="687" alt="Screenshot 2024-09-29 at 4 29 25 PM" src="https://github.com/user-attachments/assets/4661438d-52fb-40a8-a25d-97fdd0fb0522">
 
-_Figura 13. Asignación de IP y máscara de subred LAP_
+_Figura 14. Asignación de IP y máscara de subred LAP_
 
 #### 3.1.3 Servidores
 
@@ -408,27 +408,27 @@ La configuración básica de los servidores de DHCP, DNS y web, se realizó de m
 
 <img width="691" alt="Screenshot 2024-09-29 at 4 32 37 PM" src="https://github.com/user-attachments/assets/c5310079-40fc-41b4-9d8a-6f9559c591e4">
 
-_Figura 14. Asignación de puerta de enlace predeterminada servidor DHCP_
+_Figura 15. Asignación de puerta de enlace predeterminada servidor DHCP_
 
 <img width="693" alt="Screenshot 2024-09-29 at 4 32 50 PM" src="https://github.com/user-attachments/assets/605b5df0-adbb-4c86-9098-7640b4fd6316">
 
-_Figura 15. Asignación de IP y máscara de subred servidor DHCP_
+_Figura 16. Asignación de IP y máscara de subred servidor DHCP_
 
 <img width="694" alt="Screenshot 2024-09-29 at 4 34 31 PM" src="https://github.com/user-attachments/assets/94a5a4e9-ede8-48de-bfb1-bc054b73e07a">
 
-_Figura 16. Asignación de puerta de enlace predeterminada servidor DNS_
+_Figura 17. Asignación de puerta de enlace predeterminada servidor DNS_
 
 <img width="697" alt="Screenshot 2024-09-29 at 4 34 42 PM" src="https://github.com/user-attachments/assets/ca9b9b93-6284-43ed-a8ca-d7cf35c37f1b">
 
-_Figura 17. Asignación de puerta de enlace predeterminada servidor DNS_
+_Figura 18. Asignación de puerta de enlace predeterminada servidor DNS_
 
 <img width="693" alt="Screenshot 2024-09-29 at 4 37 01 PM" src="https://github.com/user-attachments/assets/0431b637-6485-4ebc-b36e-1b892bf557fe">
 
-_Figura 18. Asignación de puerta de enlace predeterminada servidor web_
+_Figura 19. Asignación de puerta de enlace predeterminada servidor web_
 
 <img width="684" alt="Screenshot 2024-09-29 at 4 37 29 PM" src="https://github.com/user-attachments/assets/eaeaad34-a4f6-434d-ba06-fc1e94764d42">
 
-_Figura 19. Asignación de puerta de enlace predeterminada servidor web_
+_Figura 20. Asignación de puerta de enlace predeterminada servidor web_
 
 #### 3.1.4 Hosts
 
@@ -436,13 +436,13 @@ Debido a que a los hosts que se encuentran dentro de la red SOHO se les asignó 
 
 <img width="692" alt="Screenshot 2024-09-29 at 4 45 35 PM" src="https://github.com/user-attachments/assets/49ed769b-b185-4021-9a4c-42556018bc7f">
 
-_Figura 20. Activación DHCP hosts_
+_Figura 21. Activación DHCP hosts_
 
 Para las impresoras, sin embargo, debido a que no tienen una pestaña de desktop, el DHCP se les activó en la ventana de _config_ en la sección de _Global settings_.
 
 <img width="694" alt="Screenshot 2024-09-29 at 4 48 20 PM" src="https://github.com/user-attachments/assets/967ce35e-e8b8-45b8-96c8-b78e93a85084">
 
-_Figura 21. Activación DHCP impresoras_
+_Figura 22. Activación DHCP impresoras_
 
 ### 3.2 Configuración avanzada y creación de VLANs
 
@@ -456,7 +456,7 @@ Habiendo hecho este procedimiento, la tablet, la laptop y el celular, finalmente
 
 <img width="269" alt="Screenshot 2024-09-29 at 6 53 52 PM" src="https://github.com/user-attachments/assets/8a279616-b822-41d6-9777-c81a625a3252">
 
-_Figura 22. Conexiones al LAP_
+_Figura 23. Conexiones al LAP_
 
 #### 3.2.2 Configuración avanzada servidor DHCP
 
@@ -464,7 +464,7 @@ La configuración avanzada del servidor DHCP se hizo, inicialmente, habilitando 
 
 <img width="996" alt="Screenshot 2024-09-29 at 7 03 23 PM" src="https://github.com/user-attachments/assets/22126b4e-fd6f-47be-a122-42fa7eb3346b">
 
-_Figura 23. Configuración avanzada servidor DHCP_
+_Figura 24. Configuración avanzada servidor DHCP_
 
 Vale la pena aclarar, que el servicio que provee el servidor DHCP solo fue utilizado por los hosts dentro de la red SOHO.
 
@@ -474,17 +474,17 @@ Por un lado, para configurar el servidor DNS, se desactivaron todos los servicio
 
 <img width="693" alt="Screenshot 2024-09-29 at 7 13 25 PM" src="https://github.com/user-attachments/assets/db69b299-3a1f-4f83-b271-c8c7346ae9b5">
 
-_Figura 24. Configuración avanzada servidor DNS_
+_Figura 25. Configuración avanzada servidor DNS_
 
 Por otro lado, en el servidor web solo se dejo activado el servicio de http, en el cual se ingresó el archivo html de la página web lfcz.net, como se puede ver en las siguientes imágenes.
 
 <img width="697" alt="Screenshot 2024-09-29 at 7 16 25 PM" src="https://github.com/user-attachments/assets/8b659556-31dd-42ee-b806-7b4c1a17fd01">
 
-_Figura 25. Configuración avanzada servidor web_
+_Figura 26. Configuración avanzada servidor web_
 
 <img width="695" alt="Screenshot 2024-09-29 at 7 18 45 PM" src="https://github.com/user-attachments/assets/378119ab-35e2-4827-867e-241ed98c6e70">
 
-_Figura 26. Sitio web lfcz.net_
+_Figura 27. Sitio web lfcz.net_
 
 #### 3.2.4 Configuración avanzada switches
 
@@ -512,7 +512,7 @@ no shutdown
 
 <img width="693" alt="Screenshot 2024-09-29 at 7 24 29 PM" src="https://github.com/user-attachments/assets/dec1805f-0f26-4893-ab59-c40a7239556d">
 
-_Figura 27. Switch 1 configurado_
+_Figura 28. Switch 1 configurado_
 
 Además, también se activo el protocolo Per VLAN Rapid Spanning Tree en los switches 1, 2 y 3 para evitar que se formaran bucles en la red a la hora de los switches comunicarse entre sí. Para activar el protocolo se utilizaron los siguientes comandos. [8]
 
