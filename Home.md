@@ -519,7 +519,33 @@ spanning-tree 20-99
 
 #### 3.2.5 Configuración avanzada routers (NAT y EIGRP)
 
+Para la traducción de direcciones IPv4 públicas a privadas y vice versa, se utilizaron dos métodos: NAT estático y PAT. El NAT estático se utilizó para la red de los servidores, ya que estos servidores necesitaban una dirección pública fija debido a debía ser posible posible acceder a ellos desde el exterior y si la dirección IP siempre esta cambiando es más difícil poder acceder. El nat estático se configuró declarando el puerto Fa0/0 del router R_Servers con interno (con el comando ip nat inside) y el puerto Serial0/0/0 como externo (con el comando ip nat outside). [9]
 
+Por otro lado, para la red SOHO se utilizó PAT o NAT sobrecargado, debido a que este tipo de traducción es más eficiente y gasta menos IPs públicas gracias a que permite que varios dispositivos utilicen una misma dirección IP pública dividiéndola por puertos. Se escogió este tipo de traducción porque dentro de la red SOHO hay varios dispositivos que necesitan acceder simultáneamente al internet. Esto se configuró con comandos como los que se pueden ver a continuación. 
+
+acces-list 1 permit 172.19.0.0 0.0.255.255
+
+ip nat inside source list 1 interface Se0/0/0 overload
+
+inter Se0/0/0
+
+ip nat outside
+
+inter fa0/1
+
+ip nat inside
+
+end
+
+Además de la traducción de direcciones, también fue necesario seleccionar y activar un protocolo de enrutamiento entre OSPF y EIGRP. Para el caso de este laboratorio se eligió el protocolo EIGRP debido a que no es una red extremadamente grande y tampoco esta en crecimiento. Además, este protocolo es un poco más fácil de configurar y manejar, y converge rápidamente. La configuración de este protocolo en los routers se hizo con comandos como los siguientes:
+
+router eigrp 1
+
+network 172.19.0.0 0.0.255.255
+
+network 200.190.3.0 0.0.0.255
+
+no auto-summary
 
 ### 3.3 Verificación
 
@@ -550,3 +576,5 @@ spanning-tree 20-99
 [7] Expertvision. Simulating HTTP and DNS Server using Cisco Packet Tracer. (16 de marzo de 2022). Accedido el 30 de septiembre de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=rwdskbgypuo
 
 [8] CURSO CCNA CISCO. Per Vlan Spanning-Tree (PVST+) Secrets of Solution for Packet PVST 3.3.2.2. (12 de octubre de 2023). Accedido el 30 de septiembre de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=S_jacYYvoiE
+
+[9] “CCNA 3 v7.0 Curriculum: Module 6 - NAT for IPv4”. ITExamAnswers.net. Accedido el 30 de septiembre de 2024. [En línea]. Disponible: https://itexamanswers.net/ccna-3-v7-0-curriculum-module-6-nat-for-ipv4.html
