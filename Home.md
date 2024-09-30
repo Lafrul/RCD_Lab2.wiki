@@ -664,9 +664,15 @@ Para verificar que el protocolo STP estuviera configurado, se utilizó el comand
 
 <img width="692" alt="Screenshot 2024-09-29 at 9 29 46 PM" src="https://github.com/user-attachments/assets/25a6b170-0dfb-4a5a-bee4-9ba8e2ea3a72">
 
+_Figura 36. Verificación protocolo STP_
+
 Esto permitió hacer la confirmación de que el protocolo STP efectivamente estaba configurado, pero además, mostró cual switch que fue asignado como puente raíz. Debido a que en la verificación que se realizó con el switch 1 salió el mensaje "This bridge is the root", se pudo saber que el switch SW1_Intranet fue asignado como puente raíz.
 
-#### 3.3.6 
+#### 3.3.6 Telnet de PC a switches y router R_SOHO
+
+<img width="279" alt="Screenshot 2024-09-29 at 9 45 08 PM" src="https://github.com/user-attachments/assets/e89d47a8-2623-4ac9-b615-2dafab982415">
+
+_Figura 37. Verificación Telnet_
 
 ## 4. Resultados y análisis
 (TODO lo que pide en el pdf con las instrucciones del laboratorio)
@@ -701,3 +707,5 @@ A pesar de algunos problemas técnicos a la hora de la elaboración de este el e
 [9] “CCNA 3 v7.0 Curriculum: Module 6 - NAT for IPv4”. ITExamAnswers.net. Accedido el 30 de septiembre de 2024. [En línea]. Disponible: https://itexamanswers.net/ccna-3-v7-0-curriculum-module-6-nat-for-ipv4.html
 
 [10]“EIGRP vs OSPF: Which Routing Protocol Is Best For Your Network?” NetSecCloud - Premium Network & Cloud Security Courses Online. Accedido el 30 de septiembre de 2024. [En línea]. Disponible: https://netseccloud.com/eigrp-vs-ospf#:~:text=EIGRP%20offers%20speed%20and%20simplicity,best%20fits%20your%20network's%20needs.
+
+[11] “Uso de telnet para probar puertos abiertos”. Acronis. Accedido el 30 de septiembre de 2024. [En línea]. Disponible: [https://www.acronis.com/es-mx/blog/posts/telnet/#:~:text=La%20herramienta%20Telnet%20permite%20el,a%20través%20de%20un%20teclado.](https://www.acronis.com/es-mx/blog/posts/telnet/#:~:text=La%20herramienta%20Telnet%20permite%20el,a%20trav%C3%A9s%20de%20un%20teclado.)
