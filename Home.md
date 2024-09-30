@@ -554,7 +554,7 @@ no auto-summary
 
 #### 3.3.1 Switches y routers
 
-Para hacer una verificación general de la configuración de los routers y switches, nuevamente se conecto un computador por consola a los dispositivos y dentro de la terminal se utilizó el comando _show running-config_, el cual muestra los siguientes resultados.
+Para hacer una verificación general de la configuración de los routers y switches, nuevamente se conecto un computador por consola a los dispositivos y dentro de la terminal se utilizó el comando _show running-config_, el cual mostró los siguientes resultados.
 
 <img width="388" alt="Screenshot 2024-09-29 at 8 32 38 PM" src="https://github.com/user-attachments/assets/51406141-0d42-45ab-abf0-95d7f0221710">
 
@@ -564,9 +564,17 @@ _Figura 29. Verificación información de direccionamiento switch_
 
 _Figura 30. Verificación información de direccionamiento router_
 
+Estos resultados se compararon con la tabla de direccionamiento para hacer la verificación de que todo estuviera correcto.
+
 #### 3.3.2 Verificación DHCP
 
 La verificación del protocolo DHCP se hizo revisando detalladamente la configuración IP de cada uno de los dispositivos utilizaban ese servicio. Se revisó que la VLAN de cada nodo terminal coincidiera con su dirección IP, máscara de subred, puerta de enlace predeterminada y dirección del servidor DNS.
+
+<img width="676" alt="Screenshot 2024-09-29 at 8 42 36 PM" src="https://github.com/user-attachments/assets/dcdf47a5-bb1d-4d12-8d36-c8b1c0a36eb2">
+
+_Figura 31. Verificación información de direccionamiento nodos terminales_
+
+#### 3.3.3 Asignación de VLANs
 
 
 
