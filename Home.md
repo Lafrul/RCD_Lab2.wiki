@@ -576,13 +576,15 @@ _Figura 31. Verificación información de direccionamiento nodos terminales_
 
 #### 3.3.3 Asignación de VLANs
 
-Para verificar que la asignación de VLANs fuera correcta se utilizó el comando _show vlan brief_ en cada uno de los switches de la red SOHO y se comparó la respuesta de este comando tanto con la tabla de direccionamiento como con la tabla de asignación de VLANs de la _Figura 2._ Además, también se 
+Para verificar que la asignación de VLANs fuera correcta se utilizó el comando _show vlan brief_ en cada uno de los switches de la red SOHO y se comparó la respuesta de este comando tanto con la tabla de direccionamiento como con la tabla de asignación de VLANs de la _Figura 2._ Además, también se verificó que en cada server pool del servidor DHCP tuviera la información correcta para su respectiva VLAN.
 
 <img width="409" alt="Screenshot 2024-09-29 at 8 53 29 PM" src="https://github.com/user-attachments/assets/ba14c6f1-1519-4de4-b27c-22a309603930">
 
 _Figura 32. Verificación asignación de VLANs_
 
+<img width="745" alt="Screenshot 2024-09-29 at 8 56 47 PM" src="https://github.com/user-attachments/assets/f837a246-ad72-4997-b03f-b6928eaf9ef8">
 
+_Figura 33. Verificación asignación de VLANs en servidor DHCP_
 
 ## 4. Resultados y análisis
 (TODO lo que pide en el pdf con las instrucciones del laboratorio)
