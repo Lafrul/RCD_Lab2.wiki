@@ -675,7 +675,46 @@ Esto permitió hacer la confirmación de que el protocolo STP efectivamente esta
 _Figura 37. Verificación Telnet_
 
 ## 4. Resultados y análisis
-(TODO lo que pide en el pdf con las instrucciones del laboratorio)
+
+Como se pudo notar en la sección anterior la comunicación entre la red SOHO y la red de servidores fue exitosa, y para confirmar una vez más esto se envió un PDU desde el PC 3 hacia el servidor web, y lo que hace esto es enviar el PDU a todos los dispositivos dentro de la red.
+
+![image](https://github.com/user-attachments/assets/8015fe19-ee7b-46a1-b1b2-84cf4193f21c)
+
+_Figura 38. Tabla PDU_
+
+Al momento de cambiar de red VLAN el PDU fue enviado al router de la red para ser redirigido a otra VLAN dentro de la red SOHO
+
+![image](https://github.com/user-attachments/assets/f6f998f2-205d-4395-bfaf-cc2efe98d704)
+
+_Figura 39. Tabla PDU 2_
+
+Una vez que termina de enviar el PDU a todos los dispositivos de la red y que estos rechazen el PDU el PDU saldrá de la red, y aquí sucedió la traducción de IPv4 privada a pública.
+
+![image](https://github.com/user-attachments/assets/52de7d9b-6956-4e93-beff-8e82836d60e8)
+
+_Figura 40. IPv4 Publica_
+
+Una vez traducida la IPv4 el PDU saltara de router en router en la red de internet para llegar a la red de servidores
+
+![image](https://github.com/user-attachments/assets/4341ef24-e00d-492a-a939-cdc54c371181)
+
+_Figura 41. PDU en la red_
+
+Una vez que entra a la red de servidores el PDU fue enviado directamente al servidor web donde es recibido exitosamente
+
+![image](https://github.com/user-attachments/assets/cb785884-b819-46f1-bea5-e71d06ba4166)
+
+_Figura 42. PDU recibido por servidor web_
+
+![image](https://github.com/user-attachments/assets/8ae41da2-1673-429f-8336-9715ab48b54a)
+
+_Figura 43. PDU desempaquetado_
+
+Una vez que el servidor web recibió el PDU, lo devolvió nuevamente y a la red SOHO mediante la red de internet y una vez que llego a la red SOHO el PDU inunda a toda la red, pero solamente es recibido por PC3 quien inicialmente envió el PDU
+
+![image](https://github.com/user-attachments/assets/4644f0ce-9ffb-45dc-b682-7d99fb03bc2f)
+
+_Figura 44. PDU recibida por PC3_
 
 ## 5. Conclusiones, retos y recomendaciones
 
