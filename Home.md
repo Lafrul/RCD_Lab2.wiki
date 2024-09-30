@@ -540,7 +540,7 @@ ip nat inside
 
 end
 
-Además de la traducción de direcciones, también fue necesario seleccionar y activar un protocolo de enrutamiento entre OSPF y EIGRP. Para el caso de este laboratorio se eligió el protocolo EIGRP debido a que no es una red extremadamente grande y tampoco esta en crecimiento. Además, este protocolo es un poco más fácil de configurar y manejar, y converge rápidamente. La configuración de este protocolo en los routers se hizo con comandos como los siguientes:
+Además de la traducción de direcciones, también fue necesario seleccionar y activar un protocolo de enrutamiento entre OSPF y EIGRP. Para el caso de este laboratorio se eligió el protocolo EIGRP debido a que no es una red extremadamente grande y tampoco esta en crecimiento. Además, este protocolo es un poco más fácil de configurar y manejar, y converge rápidamente. La configuración de este protocolo en los routers se hizo con comandos como los siguientes: [10]
 
 router eigrp 1
 
@@ -552,7 +552,9 @@ no auto-summary
 
 ### 3.3 Verificación
 
-(TODAS las configuraciones. Con las preguntas que hay en procedimiento. (FALTAN SUBTITULOS TODAVIA))
+#### 3.3.1 Switches y routers
+
+Para hacer una verificación general de la configuración de los routers y switches
 
 ## 4. Resultados y análisis
 (TODO lo que pide en el pdf con las instrucciones del laboratorio)
@@ -581,3 +583,5 @@ no auto-summary
 [8] CURSO CCNA CISCO. Per Vlan Spanning-Tree (PVST+) Secrets of Solution for Packet PVST 3.3.2.2. (12 de octubre de 2023). Accedido el 30 de septiembre de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=S_jacYYvoiE
 
 [9] “CCNA 3 v7.0 Curriculum: Module 6 - NAT for IPv4”. ITExamAnswers.net. Accedido el 30 de septiembre de 2024. [En línea]. Disponible: https://itexamanswers.net/ccna-3-v7-0-curriculum-module-6-nat-for-ipv4.html
+
+[10]“EIGRP vs OSPF: Which Routing Protocol Is Best For Your Network?” NetSecCloud - Premium Network & Cloud Security Courses Online. Accedido el 30 de septiembre de 2024. [En línea]. Disponible: https://netseccloud.com/eigrp-vs-ospf#:~:text=EIGRP%20offers%20speed%20and%20simplicity,best%20fits%20your%20network's%20needs.
