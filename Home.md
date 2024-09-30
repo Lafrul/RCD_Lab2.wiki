@@ -414,7 +414,7 @@ login
 
 exit
 
-banner motd #Soy el switch/router "Nombre"
+banner motd #Soy el switch/router "Nombre"#
 
 interface range fa0/1-24
 
@@ -670,6 +670,8 @@ Esto permitió hacer la confirmación de que el protocolo STP efectivamente esta
 
 #### 3.3.6 Telnet de PC a switches y router R_SOHO
 
+Finalmente, la última verificación que se hizo fue comprobar si era posible hacer Telnet desde una de las PCs hasta todos los switches y routers de la red SOHO. Para esto se utilizó el comando TCP/IP Telnet seguido de cada una de las direcciones IP de los switches y routers, y el resultado fue satisfactorio como se puede observar en la siguiente imagen.
+
 <img width="279" alt="Screenshot 2024-09-29 at 9 45 08 PM" src="https://github.com/user-attachments/assets/e89d47a8-2623-4ac9-b615-2dafab982415">
 
 _Figura 37. Verificación Telnet_
@@ -747,4 +749,4 @@ A pesar de algunos problemas técnicos a la hora de la elaboración de este el e
 
 [10]“EIGRP vs OSPF: Which Routing Protocol Is Best For Your Network?” NetSecCloud - Premium Network & Cloud Security Courses Online. Accedido el 30 de septiembre de 2024. [En línea]. Disponible: https://netseccloud.com/eigrp-vs-ospf#:~:text=EIGRP%20offers%20speed%20and%20simplicity,best%20fits%20your%20network's%20needs.
 
-[11] “Uso de telnet para probar puertos abiertos”. Acronis. Accedido el 30 de septiembre de 2024. [En línea]. Disponible: [https://www.acronis.com/es-mx/blog/posts/telnet/#:~:text=La%20herramienta%20Telnet%20permite%20el,a%20través%20de%20un%20teclado.](https://www.acronis.com/es-mx/blog/posts/telnet/#:~:text=La%20herramienta%20Telnet%20permite%20el,a%20trav%C3%A9s%20de%20un%20teclado.)
+[11] “Uso de telnet para probar puertos abiertos”. Acronis. Accedido el 30 de septiembre de 2024. [En línea]. Disponible: [https://www.acronis.com/es-mx/blog/posts/telnet/#:~:text=La%20herramienta%20Telnet%20permite%20el,a%20través%20de%20un%20teclado.]
