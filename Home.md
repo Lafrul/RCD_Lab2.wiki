@@ -457,8 +457,17 @@ _Figura 22. Conexiones al LAP_
 
 #### 3.2.2 Configuración avanzada servidor DHCP
 
+La configuración avanzada del servidor DHCP se hizo, inicialmente, habilitando el servicio de DHCP en la ventana de _Services_ y deshabilitando todos los demás. Una vez habilitado el servicio, se crearon 3 server pools, una para cada una de las VLANs a las que se conectan los hosts (20, 40 y 55). En la siguiente imagen se puede observar la interfaz en donde se configuro el DHCP y la tabla con los 3 pools. [6]
+
+<img width="996" alt="Screenshot 2024-09-29 at 7 03 23 PM" src="https://github.com/user-attachments/assets/22126b4e-fd6f-47be-a122-42fa7eb3346b">
+
+_Figura 23. Configuración avanzada servidor DHCP_
+
+Vale la pena aclarar, que el servicio que provee el servidor DHCP solo fue utilizado por los hosts dentro de la red SOHO.
 
 #### 3.2.3 Configuración avanzada servidor DNS y servidor web
+
+
 
 #### 3.2.4 Configuración avanzada switches
 
@@ -487,3 +496,5 @@ _Figura 22. Conexiones al LAP_
 [4] Dhulfiqar Zoltan. (CCNP ENCOR v8) 20.2.1 Packet Tracer - Configure a Basic WLAN on the WLC. (21 de julio de 2021). Accedido el 29 de septiembre de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=DXe4WymPApI
 
 [5] Keith Barker - The OG of IT. Cisco Wireless LAN Controller (WLC) Interface Groups. (1 de agosto de 2020). Accedido el 29 de septiembre de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=BYL5Ud8ABvM
+
+[6] Network for you. DHCP Lab for Multiple VLAN in Packet Tracer | Networkforyou | CCNA 200-301. (28 de agosto de 2022). Accedido el 30 de septiembre de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=FvNVaEJc1xo
