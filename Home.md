@@ -658,7 +658,15 @@ _Figura 35. Verificación conectividad diferentes VLANs_
 
 Nuevamente se pudo observar que los paquetes llegaron de un dispositivo a otro (PC1 y PC4), lo que permitió comprobar que que hay conectividad entre VLANs y a sus respectivas puertas de enlace.
 
-#### 3.3.5
+#### 3.3.5 Protocolo STP
+
+Para verificar que el protocolo STP estuviera configurado, se utilizó el comando _show spanning-tree_ en los switches de la red SOHO, el cual da como resultado algo como lo que se puede ver en la siguiente imagen.
+
+<img width="692" alt="Screenshot 2024-09-29 at 9 29 46 PM" src="https://github.com/user-attachments/assets/25a6b170-0dfb-4a5a-bee4-9ba8e2ea3a72">
+
+Esto permitió hacer la confirmación de que el protocolo STP efectivamente estaba configurado, pero además, mostró cual switch que fue asignado como puente raíz. Debido a que en la verificación que se realizó con el switch 1 salió el mensaje "This bridge is the root", se pudo saber que el switch SW1_Intranet fue asignado como puente raíz.
+
+#### 3.3.6 
 
 ## 4. Resultados y análisis
 (TODO lo que pide en el pdf con las instrucciones del laboratorio)
