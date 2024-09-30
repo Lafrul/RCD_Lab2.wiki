@@ -467,7 +467,21 @@ Vale la pena aclarar, que el servicio que provee el servidor DHCP solo fue utili
 
 #### 3.2.3 Configuración avanzada servidor DNS y servidor web
 
+Por un lado, para configurar el servidor DNS, se desactivaron todos los servicios en la ventana de _Services_ excepto por el servicio de DNS. En la sección de DNS se creó un _A Record_ con la dirección IPv4 del servidor web y el nombre de la página web lfcz.net.
 
+<img width="693" alt="Screenshot 2024-09-29 at 7 13 25 PM" src="https://github.com/user-attachments/assets/db69b299-3a1f-4f83-b271-c8c7346ae9b5">
+
+_Figura 24. Configuración avanzada servidor DNS_
+
+Por otro lado, en el servidor web solo se dejo activado el servicio de http, en el cual se ingresó el archivo html de la página web lfcz.net, como se puede ver en las siguientes imágenes.
+
+<img width="697" alt="Screenshot 2024-09-29 at 7 16 25 PM" src="https://github.com/user-attachments/assets/8b659556-31dd-42ee-b806-7b4c1a17fd01">
+
+_Figura 25. Configuración avanzada servidor web_
+
+<img width="695" alt="Screenshot 2024-09-29 at 7 18 45 PM" src="https://github.com/user-attachments/assets/378119ab-35e2-4827-867e-241ed98c6e70">
+
+_Figura 26. Sitio web lfcz.net_
 
 #### 3.2.4 Configuración avanzada switches
 
@@ -498,3 +512,5 @@ Vale la pena aclarar, que el servicio que provee el servidor DHCP solo fue utili
 [5] Keith Barker - The OG of IT. Cisco Wireless LAN Controller (WLC) Interface Groups. (1 de agosto de 2020). Accedido el 29 de septiembre de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=BYL5Ud8ABvM
 
 [6] Network for you. DHCP Lab for Multiple VLAN in Packet Tracer | Networkforyou | CCNA 200-301. (28 de agosto de 2022). Accedido el 30 de septiembre de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=FvNVaEJc1xo
+
+[7] Expertvision. Simulating HTTP and DNS Server using Cisco Packet Tracer. (16 de marzo de 2022). Accedido el 30 de septiembre de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=rwdskbgypuo
