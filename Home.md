@@ -576,16 +576,19 @@ _Figura 31. Verificación información de direccionamiento nodos terminales_
 
 #### 3.3.3 Asignación de VLANs
 
+Para verificar que la asignación de VLANs fuera correcta se utilizó el comando _show vlan brief_ en cada uno de los switches de la red SOHO y se comparó la respuesta de este comando tanto con la tabla de direccionamiento como con la tabla de asignación de VLANs de la _Figura 2._ Además, también se 
+
+<img width="409" alt="Screenshot 2024-09-29 at 8 53 29 PM" src="https://github.com/user-attachments/assets/ba14c6f1-1519-4de4-b27c-22a309603930">
+
+_Figura 32. Verificación asignación de VLANs_
+
 
 
 ## 4. Resultados y análisis
 (TODO lo que pide en el pdf con las instrucciones del laboratorio)
 
-## 5. Retos presentados y recomendaciones
-(Con respecto a aspectos tecnicos y de trabajo en equipo)
-
-## 6. Conclusiones
-(Conclusiones del laboratorio)
+## 5. Conclusiones, retos y recomendaciones
+(Con respecto a aspectos tecnicos y de trabajo en equipo)(Conclusiones del laboratorio)
 
 ## Referencias
 [1] Howard. “Construyendo una red SOHO robusta: dispositivos esenciales y guía de configuración | Comunidad FS”. Knowledge. Accedido el 25 de septiembre de 2024. [En línea]. Disponible: https://community.fs.com/es/article/what-is-a-small-office-home-office-soho-network-and-how-to-set-up-one.html
